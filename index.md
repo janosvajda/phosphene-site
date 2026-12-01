@@ -18,7 +18,7 @@ title: Phosphene
 I made Phosphene for myself, because I love listening to music and I like
 having something nice to look at while I do. Play a song in any app and
 Phosphene draws along with it: the bass, the drums, the voice, the quiet bits
-and the loud bits. There are 40 visuals to choose from, and all of them are my
+and the loud bits. There are 46 visuals to choose from, and all of them are my
 own artwork: every drawing, every painting and every animation. Some are built
 from maths, some are little cartoons and painted tapestries I drew, and one
 keeps making up new pictures by itself.
@@ -26,24 +26,20 @@ keeps making up new pictures by itself.
 It's free. There's no account, no ads and no tracking, and your music never
 leaves your Mac.
 
-## What's new in 1.2
+## What's new in 1.3
 
 <div class="cards">
   <div class="card">
-    <h3>More windows</h3>
-    <p>Open up to four more windows of visuals, each showing its own visual or the same as the main window, and show one full screen on another screen or a projector.</p>
+    <h3>Six new visuals</h3>
+    <p>Frogs dancing in headphones, a night drive through a painted city, a pixel tunnel, a pixel lake, a cactus vortex, and π drawn in a circle, page after page.</p>
   </div>
   <div class="card">
-    <h3>Five new visuals</h3>
-    <p>Two painted tapestries, Cyber Folk Art and The 70s Never Come Back, plus Abandoned Seahorse, Automatized Hubris and Quark–Gluon Beauty Salon.</p>
+    <h3>Previous Visual</h3>
+    <p>Go back through the last 20 visuals with the Left Arrow, or swipe with two fingers on the trackpad, like turning a page.</p>
   </div>
   <div class="card">
-    <h3>New roses</h3>
-    <p>Rose Curve is drawn again from scratch: three velvet-red roses on a rose bush, each one blooming with its own drum.</p>
-  </div>
-  <div class="card">
-    <h3>Closer to the music</h3>
-    <p>The visuals catch every drum hit, even fast rolls, keep moving in quiet passages, and keep playing while a menu or Settings is open.</p>
+    <h3>A new Starfield</h3>
+    <p>A slow glide through real-looking deep space, past nebulas in their own colours and galaxies of every kind.</p>
   </div>
 </div>
 
@@ -87,18 +83,35 @@ leaves your Mac.
 ## A few of the visuals
 
 <div class="gallery">
-  <figure><a href="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}" alt="The 70s Never Come Back: dreaming women, a whale, a cat and a deer on a soft 70s tapestry" loading="lazy" width="960" height="540"></a><figcaption>The 70s Never Come Back <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}" alt="Cyber Folk Art: owls, foxes, eyes, suns and moons on a woven tapestry, with ribbons across it" loading="lazy" width="960" height="540"></a><figcaption>Cyber Folk Art <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}" alt="Visualised Cactus Void: a violet vortex of cactus sheets round a glowing eye, two round cactuses and a dark pool mirroring it all" loading="lazy" width="960" height="540"></a><figcaption>Visualised Cactus Void <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}" alt="Eight-Bit Might Have Been a Dream: a tunnel of jagged 8-bit arches over a grid floor, in big pixels and four colours" loading="lazy" width="960" height="540"></a><figcaption>Eight-Bit Might Have Been a Dream <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}" alt="The 70s Never Come Back: dreaming women, a whale, a cat and a deer on a soft 70s tapestry" loading="lazy" width="960" height="540"></a><figcaption>The 70s Never Come Back</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}" alt="Cyber Folk Art: owls, foxes, eyes, suns and moons on a woven tapestry, with ribbons across it" loading="lazy" width="960" height="540"></a><figcaption>Cyber Folk Art</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/rose-curve.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/rose-curve.jpg" | relative_url }}" alt="Rose Curve: three velvet-red roses on their thorny stems, with buds" loading="lazy" width="960" height="540"></a><figcaption>Rose Curve</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/quark-gluon-beauty-salon.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/quark-gluon-beauty-salon.jpg" | relative_url }}" alt="Quark–Gluon Beauty Salon: glowing balls of swirling smoke, each with three bright quarks" loading="lazy" width="960" height="540"></a><figcaption>Quark–Gluon Beauty Salon <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/abandoned-seahorse.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/abandoned-seahorse.jpg" | relative_url }}" alt="Abandoned Seahorse: two spirals of paper discs joined by a glowing line of lace" loading="lazy" width="960" height="540"></a><figcaption>Abandoned Seahorse <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/automatized-hubris.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/automatized-hubris.jpg" | relative_url }}" alt="Automatized Hubris: a sculpture of brightly coloured blocks over a grid of light" loading="lazy" width="960" height="540"></a><figcaption>Automatized Hubris <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/quark-gluon-beauty-salon.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/quark-gluon-beauty-salon.jpg" | relative_url }}" alt="Quark–Gluon Beauty Salon: glowing balls of swirling smoke, each with three bright quarks" loading="lazy" width="960" height="540"></a><figcaption>Quark–Gluon Beauty Salon</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/abandoned-seahorse.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/abandoned-seahorse.jpg" | relative_url }}" alt="Abandoned Seahorse: two spirals of paper discs joined by a glowing line of lace" loading="lazy" width="960" height="540"></a><figcaption>Abandoned Seahorse</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/automatized-hubris.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/automatized-hubris.jpg" | relative_url }}" alt="Automatized Hubris: a sculpture of brightly coloured blocks over a grid of light" loading="lazy" width="960" height="540"></a><figcaption>Automatized Hubris</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/autumn-tea.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/autumn-tea.jpg" | relative_url }}" alt="Autumn Tea: leaves blowing across a watercolour sky, a snail on its branch" loading="lazy" width="960" height="540"></a><figcaption>Autumn Tea</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/moon-tide.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/moon-tide.jpg" | relative_url }}" alt="Moon Tide: paper moths flying into the moon" loading="lazy" width="960" height="540"></a><figcaption>Moon Tide</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/comet-of-friends.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/comet-of-friends.jpg" | relative_url }}" alt="Comet of Friends: a cat and an alien dancing" loading="lazy" width="960" height="540"></a><figcaption>Comet of Friends</figcaption></figure>
 </div>
 
 ## Version history
+
+### 1.3 (1 December 2026)
+
+- Six new visuals: Eight-Bit Might Have Been a Dream, Frogs Never Use
+  Headphones, Happy Pi Day, The Pixel Lake Keeps Their Pixel Secrets, This
+  Is Not a Garden and Visualised Cactus Void. That makes 46.
+- Previous Visual: Left Arrow, or a two-finger swipe on the trackpad, goes
+  back through the last 20 visuals.
+- Starfield is rebuilt: a slow glide through real-looking deep space.
+- Gyroid veers off into the side tunnels.
+- Cyber Folk Art's fox strolls about its cell, and a wave runs along a
+  ribbon on every kick.
+- Automatized Hubris: each platform follows its own part of the music, and
+  the floor grid glows from green to orange.
+- Random rotation plays every ticked visual once before any repeats.
 
 ### 1.2 (November 2026)
 

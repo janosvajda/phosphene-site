@@ -31,6 +31,11 @@ seconds.
 ## Keys
 
 - Space or Right Arrow (⌘N): next visual
+- Left Arrow (⌘[): previous visual. It goes back through the last 20
+  visuals, each as it looked; Next then comes forward through them again
+- Two-finger swipe on the trackpad (or a Magic Mouse) over the picture:
+  right for the previous visual, left for the next, as in Safari (when
+  Swipe between pages is on in System Settings)
 - L (⌘L): lock or unlock the current visual
 - F (⌃⌘F): full screen on or off
 - ⌘B: show the visual list
@@ -73,8 +78,8 @@ list (or Control-click it) and choose Play and Lock; on the locked visual the
 same menu says Unlock.
 
 - While locked, the visual stays until you unlock it.
-- Next Visual (Space) still works: it moves to another visual, and the lock
-  stays on the new one. Clicking a name in the visual list does the same.
+- Next Visual (Space) and Previous Visual (Left Arrow) still work: they move
+  to another visual, and the lock stays on the new one. Clicking a name in the visual list does the same.
 - "🔒 Locked" appears briefly in the top-right corner, and a padlock shows in
   the window title, in the visual list and next to the locked visual's name.
 - To unlock, press L again, choose Visuals → Unlock Visual, click Unlock at
@@ -91,8 +96,8 @@ whatever the main window shows, or pick any visual for it. To change a
 window's visual later, right-click the picture (or Control-click it) and
 choose another.
 
-- Move and size it like any window, or drag it to another screen or a
-  projector and show it full screen there.
+- Move and size it like any window, or drag it to another screen and show
+  it full screen there.
 - To show it full screen, click its green button, choose View → Enter Full
   Screen, or press F while it is in front. Esc leaves full screen.
 - Close it with its close button or ⌘W.
