@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Phosphene Privacy Policy
 
-Effective date: 15 November 2026
+Effective date: 11 December 2026
 
 Phosphene is a free macOS audio visualizer developed by Jan Vajda. It processes
 audio on your Mac to produce visuals. Phosphene does not send your audio,
@@ -46,6 +46,13 @@ and visual-selection preferences.
 The sandboxed app stores these files in its own container's Application Support
 folder. Development builds may use the project folder or an explicitly selected
 development location.
+
+Shows: their names and settings, and where each chosen picture is on your
+Mac, are kept in the same folder. Your pictures are never copied, changed,
+moved or deleted: Phosphene only remembers where they are, in the way macOS
+gives an app to open again a file you chose earlier, and only reads them.
+It can read only the pictures you choose, and never uploads anything.
+Deleting a show deletes only its settings.
 
 Use Settings → Open Settings Folder to find these files.
 You can delete them in Finder; quitting the app before deleting settings prevents

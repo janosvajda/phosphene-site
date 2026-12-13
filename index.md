@@ -18,33 +18,34 @@ title: Phosphene
 I made Phosphene for myself, because I love listening to music and I like
 having something nice to look at while I do. Play a song in any app and
 Phosphene draws along with it: the bass, the drums, the voice, the quiet bits
-and the loud bits. There are 46 visuals to choose from, and all of them are my
+and the loud bits. There are 54 visuals to choose from, and all of them are my
 own artwork: every drawing, every painting and every animation. Some are built
 from maths, some are little cartoons and painted tapestries I drew, and one
 keeps making up new pictures by itself.
 
+Phosphene runs on its own graphics engine and its own music analysis engine,
+which I wrote for it and for the Mac's graphics hardware, so the visuals stay
+smooth and follow the music closely. You can open up to four more windows,
+each with its own visual or following the main one.
+
 It's free. There's no account, no ads and no tracking, and your music never
 leaves your Mac.
 
-## What's new in 1.3
+## What's new in 1.4
 
 <div class="cards">
   <div class="card">
-    <h3>Six new visuals</h3>
-    <p>Frogs dancing in headphones, a night drive through a painted city, a pixel tunnel, a pixel lake, a cactus vortex, and π drawn in a circle, page after page.</p>
+    <h3>Eight new visuals</h3>
+    <p>Glowing ribbons, a felt-paper landscape, a neon equalizer, a ring of spectrum bars, op-art stripes, a soap bubble's colours, an LED equalizer, and two hummingbirds.</p>
   </div>
   <div class="card">
-    <h3>Previous Visual</h3>
-    <p>Go back through the last 20 visuals with the Left Arrow, or swipe with two fingers on the trackpad, like turning a page.</p>
-  </div>
-  <div class="card">
-    <h3>A new Starfield</h3>
-    <p>A slow glide through real-looking deep space, past nebulas in their own colours and galaxies of every kind.</p>
+    <h3>Shows</h3>
+    <p>Put up to five scenes together to present or perform with. In each one a visual plays over a picture of your own, and you step through them with the arrow keys or a clicker.</p>
   </div>
 </div>
 
 <div class="feature">
-  <img class="shot" src="{{ "/assets/screenshots/visual-list.jpg" | relative_url }}" alt="The visual list open over Moon Tide, with the Visuals tab on its edge" loading="lazy" width="960" height="600">
+  <img class="shot" src="{{ "/assets/screenshots/visual-list.jpg" | relative_url }}" alt="The visual list open over Moon Tide, with its Visuals and Shows tabs" loading="lazy" width="960" height="600">
   <div>
     <h3>Pick your favourites</h3>
     <p>Tick the ones you like and Phosphene switches between them on the beat. Click a name to see it straight away.</p>
@@ -83,8 +84,16 @@ leaves your Mac.
 ## A few of the visuals
 
 <div class="gallery">
-  <figure><a href="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}" alt="Visualised Cactus Void: a violet vortex of cactus sheets round a glowing eye, two round cactuses and a dark pool mirroring it all" loading="lazy" width="960" height="540"></a><figcaption>Visualised Cactus Void <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}" alt="Eight-Bit Might Have Been a Dream: a tunnel of jagged 8-bit arches over a grid floor, in big pixels and four colours" loading="lazy" width="960" height="540"></a><figcaption>Eight-Bit Might Have Been a Dream <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/tiny-equalizer.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/tiny-equalizer.jpg" | relative_url }}" alt="Tiny Equalizer: gold, green and cyan ribbons of light weaving across a spectrum of thin bars" loading="lazy" width="960" height="540"></a><figcaption>Tiny Equalizer <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}" alt="Hummingbirds: a green and a blue hummingbird at a pencil-drawn flower, over a meadow and a pale sun" loading="lazy" width="960" height="540"></a><figcaption>Hummingbirds <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}" alt="Bubbleic Transformations: the colours of a soap bubble, rainbow stripes below blue and amber swirls" loading="lazy" width="960" height="540"></a><figcaption>Bubbleic Transformations <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/hidden-blue-zebra.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hidden-blue-zebra.jpg" | relative_url }}" alt="Hidden Blue Zebra: black and cream stripes swirling into two whirlpools, crossed by electric blue lines" loading="lazy" width="960" height="540"></a><figcaption>Hidden Blue Zebra <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}" alt="The Great Ketchup Debate: an LED equalizer of peach, pink and magenta blocks, mirrored below, on dark blue" loading="lazy" width="960" height="540"></a><figcaption>The Great Ketchup Debate <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}" alt="Boring Is Underrated: a felt-paper landscape, a pale sun in paper rings, cream clouds and brick columns over layered paper waves" loading="lazy" width="960" height="540"></a><figcaption>Boring Is Underrated <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}" alt="The Conclusionless Approach: a neon equalizer of glowing blocks, cyan through violet and magenta to amber, over a wet floor with coloured smoke above" loading="lazy" width="960" height="540"></a><figcaption>The Conclusionless Approach <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}" alt="From orange to volta: a ring of orange, pink and violet spectrum bars round a starburst, with a mirrored waveform reaching to both edges" loading="lazy" width="960" height="540"></a><figcaption>From orange to volta <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}" alt="Visualised Cactus Void: a violet vortex of cactus sheets round a glowing eye, two round cactuses and a dark pool mirroring it all" loading="lazy" width="960" height="540"></a><figcaption>Visualised Cactus Void</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}" alt="Eight-Bit Might Have Been a Dream: a tunnel of jagged 8-bit arches over a grid floor, in big pixels and four colours" loading="lazy" width="960" height="540"></a><figcaption>Eight-Bit Might Have Been a Dream</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}" alt="The 70s Never Come Back: dreaming women, a whale, a cat and a deer on a soft 70s tapestry" loading="lazy" width="960" height="540"></a><figcaption>The 70s Never Come Back</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}" alt="Cyber Folk Art: owls, foxes, eyes, suns and moons on a woven tapestry, with ribbons across it" loading="lazy" width="960" height="540"></a><figcaption>Cyber Folk Art</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/rose-curve.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/rose-curve.jpg" | relative_url }}" alt="Rose Curve: three velvet-red roses on their thorny stems, with buds" loading="lazy" width="960" height="540"></a><figcaption>Rose Curve</figcaption></figure>
@@ -98,7 +107,19 @@ leaves your Mac.
 
 ## Version history
 
-### 1.3 (1 December 2026)
+### 1.4 (14 December 2026)
+
+- Eight new visuals: Boring Is Underrated, Bubbleic Transformations, From
+  orange to volta, Hidden Blue Zebra, Hummingbirds, The Conclusionless
+  Approach, The Great Ketchup Debate and Tiny Equalizer. That makes 54.
+- Shows: up to five scenes to present or perform with, each a visual over
+  a picture of your own. Your pictures are only read, never copied or
+  changed.
+- Pin replaces Lock: P pins the visual on screen.
+- Many older visuals follow the music more closely.
+- Small fixes and UI polish.
+
+### 1.3 (2 December 2026)
 
 - Six new visuals: Eight-Bit Might Have Been a Dream, Frogs Never Use
   Headphones, Happy Pi Day, The Pixel Lake Keeps Their Pixel Secrets, This

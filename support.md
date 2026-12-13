@@ -30,18 +30,23 @@ seconds.
 
 ## Keys
 
-- Space or Right Arrow (⌘N): next visual
-- Left Arrow (⌘[): previous visual. It goes back through the last 20
-  visuals, each as it looked; Next then comes forward through them again
+- Space, Right Arrow or Page Down (⌘N): next visual (in a show: next
+  scene)
+- Left Arrow or Page Up (⌘[): previous visual (in a show: previous
+  scene). It goes back through the last 20 visuals, each as it looked;
+  Next then comes forward through them again
 - Two-finger swipe on the trackpad (or a Magic Mouse) over the picture:
   right for the previous visual, left for the next, as in Safari (when
   Swipe between pages is on in System Settings)
-- L (⌘L): lock or unlock the current visual
+- P (⌘P): pin or unpin the current visual
+- S: Stop. Phosphene's picture fades out; press S again to bring the
+  visuals back. The music is still followed, so they return in time
 - F (⌃⌘F): full screen on or off
 - ⌘B: show the visual list
 - ⌥⌘A: Analyse Music
 - ⇧⌘N: new window showing the same visual as the main window
 - ⌘,: open Settings
+- 1 to 5: in a show, go to that scene
 - Esc: close the visual list, or leave full screen
 - ⌘W: close the front window (closing the main window quits)
 - ⌘Q: quit
@@ -61,30 +66,161 @@ once. With Keyboard navigation turned on (System Settings →
 Keyboard) or VoiceOver, ⌘B also puts the keyboard in it: Tab moves through the
 list and Space ticks a box.
 
-- The checkboxes choose which visuals take turns.
+- At the top of the list are Analyse Music and New Window.
+- The list has two tabs: Visuals, for the visuals that come with Phosphene,
+  and Shows, for your shows (see Shows below). At the top of the Visuals tab,
+  a line says how many visuals take turns (or which one is pinned), next to
+  the Pin Visual button.
+- The checkboxes choose which built-in visuals take turns. Shows have no
+  checkbox: they never take turns with the visuals.
 - Click a name to show that visual right away, even if it is unchecked. With
   no music playing, it starts as soon as sound arrives.
-- All Visuals checks every visual, or clears them all if all are checked.
+- All Visuals checks every built-in visual, or clears them all if
+  all are checked.
 - If nothing is checked, Phosphene shows only the listening line.
 - When a new visual comes on, its name shows for a moment in the bottom-left
   corner. Click it to open the visual list.
 
-## Locking a visual
+## Shows
 
-Normally the visuals change by themselves. To keep the one on screen, press L,
-choose Visuals → Lock Visual, or click Lock at the top of the visual list. To
-play another visual and lock it at once, right-click its name in the visual
-list (or Control-click it) and choose Play and Lock; on the locked visual the
-same menu says Unlock.
+A show is a set of up to 5 scenes, played one after another while you
+present or perform. In each scene, Tiny Equalizer, Waveform Rings, Spectrum
+Mandala, The Conclusionless Approach, From orange to volta or Audio Sphere
+plays over a picture of your own,
+following the music. Shows are kept apart from the visuals: they never take
+turns with them, and they play only when you start one.
 
-- While locked, the visual stays until you unlock it.
+A show always plays in the main window, one show at a time. You can't
+choose a show for one of the more windows, and two shows never play at
+once. That's on purpose: a show is led by one presenter with one set of
+keys, so every key press, clicker press or shortcut moves the one show
+everyone sees, never a different one by mistake. To put the show on
+another screen as well, open a window with Same as Main Window: it shows
+exactly what the main window shows, and moves with it.
+
+1. Open the visual list, click the Shows tab, and click New Show…
+   (or choose Visuals → New Show…). The window has a tab for the
+   Overview, one for each scene, and + to add a scene.
+2. In a scene's tab, click Choose Image… and pick a JPEG or PNG picture of
+   up to 10 MB and 50 megapixels.
+3. Choose how it sits on the screen when its shape differs from the screen:
+   - Fill covers the whole screen; the parts that do not fit are cut off
+     evenly.
+   - Fit shows the whole picture, with black bars around it.
+   - Stretch covers the whole screen, squeezed to its shape.
+   The preview in the window shows exactly how it will look, and a line under
+   it says what happens to the picture.
+4. Choose the visual, and how far the picture is dimmed: a dimmer picture
+   lets soft music show. The main window plays the scene in view while you
+   choose.
+5. Click + for another scene (it starts with the same visual, dim and
+   placement), or Delete Scene to take the one in view out.
+6. In the Overview tab, give the show a name, and choose:
+   - After the last scene: stay on it, or go back to Scene 1.
+   - Change between scenes: a quick cut, a short fade (half a second) or a
+     slow fade (one and a half seconds).
+   - Next scene: only when you move on (the default), or also by itself
+     after a time: one from the menu (10 seconds to 10 minutes), or a
+     custom time. For a custom time, type minutes and seconds (for example
+     2:34) or use the arrows beside it, a second at a time; it can be from
+     0:10 to 10:00. The time is the same for every scene of the show, and
+     belongs to that show alone.
+7. Click Save (or press Return). Save waits until every scene has a
+   picture; the line at the bottom of the window says which still need one.
+   Cancel (or Esc) and the window's close button keep the show as it was;
+   if you changed something, Phosphene asks first whether to save.
+
+## Playing a show
+
+Click the show's name in the Shows tab, or the Play button below it (or
+right-click the name and choose Play). The list closes at once, so
+whoever is watching sees the show and not the list. It starts from
+Scene 1. Nothing is written over a show's picture; the window's title
+says its name and the scene ("Friday Gig · Scene 2 of 5"). Then:
+
+- Right Arrow, Space or Page Down: next scene
+- Left Arrow or Page Up: previous scene
+- 1 to 5: go to that scene
+- S: Stop. Phosphene's picture fades out; press S again to bring the
+  show back
+- To leave the show, choose a visual in the visual list. Esc never ends
+  a show
+
+From another app, too: while a show plays, hold Control, Option and Command
+(⌃⌥⌘) and press Right Arrow or Left Arrow for the next or previous scene,
+1 to 5 to go to a scene, or S for Stop. They work even while you
+are in other software, such as your slides or music app, so you never have
+to switch back to Phosphene. They need no permission: they are macOS's own
+system-wide shortcuts, Phosphene sees no other key presses, and they are
+let go when the show ends. If another app already uses one of them, that
+one stays with the other app.
+
+With Next scene set to a time, each scene also moves on by itself once it
+has had that much music, on a beat. The time waits during silence and
+while stopped, and starts again for each scene, whichever way it came on. On
+the last scene, the show stays or goes back to Scene 1, as After the last
+scene says. The keys always work too.
+
+A presentation clicker works too: it sends Page Down and Page Up (or the
+arrows). Next Visual, Previous Visual and a swipe on the trackpad also step
+through the scenes while a show plays. Choosing a visual in the list also
+ends the show. The show goes on through quiet moments: when the music
+comes back, so does the scene. A scene always comes on with its picture: if
+the picture is still being read (a jump to a far scene, for example), the
+scene on screen stays the moment it takes.
+
+## Changing or deleting a show
+
+Click the pencil (Edit…) or the trash can (Delete…) below its name in
+the Shows tab. Afterwards the list is open on Shows again. The same two are in the menu when you right-click its
+name, or the picture while it plays.
+
+- You can have up to 10 shows. To make another, delete one first.
+- If a show was removed outside Phosphene while Phosphene is open,
+  Phosphene says so when you choose it and brings the list up to date.
+- Your pictures are never changed, moved, copied or deleted. A show only
+  remembers where each picture is and reads it from there. Deleting a show
+  deletes only the show's settings; your pictures stay where they are.
+- A show finds its picture again after you rename it or move it to another
+  folder on the same disk. If you delete the picture, or the disk it is on
+  is not connected, its scene has no picture until it is back.
+- A picture that looks like a JPEG or PNG but is damaged is refused when
+  you choose it. If a show's picture cannot be found (it was deleted, or
+  is in the Bin), that scene keeps its number and plays its visual alone;
+  Edit… says on that scene which picture is missing. When you start
+  such a show, Phosphene first tells you which scenes have no picture,
+  and the show starts when you click OK. A picture put back from the Bin
+  is found again. A show
+  whose pictures are all missing stays in Shows the same way. A picture
+  that cannot be loaded (for example, too large for the memory left) is
+  tried again a few times; if it still cannot be loaded, its scene plays
+  its visual alone and the window's title says "picture could not be loaded".
+- If a show cannot be saved (for example, the disk is full), Phosphene says
+  why and opens the window again with your changes, so nothing is lost.
+  Quitting while a show is being saved waits until it is saved; if it
+  cannot be saved, Phosphene stays open and opens the window again.
+
+## Pinning a visual
+
+Normally the visuals change by themselves. To keep the one on screen, press P,
+choose Visuals → Pin Visual, or click Pin Visual at the top of the Visuals tab.
+To play another visual and pin it at once, right-click its name in the visual
+list (or Control-click it) and choose Play and Pin; on the pinned visual the
+same menu says Unpin.
+
+- Pin Visual needs a visual on screen: while nothing plays yet (only the
+  listening line), it is greyed out. A pin from last time can always be
+  taken off.
+- Shows cannot be pinned: they move on only with their keys, so P does
+  nothing while a show plays. A visual pinned before the show stays pinned.
+- While pinned, the visual stays until you unpin it.
 - Next Visual (Space) and Previous Visual (Left Arrow) still work: they move
-  to another visual, and the lock stays on the new one. Clicking a name in the visual list does the same.
-- "🔒 Locked" appears briefly in the top-right corner, and a padlock shows in
-  the window title, in the visual list and next to the locked visual's name.
-- To unlock, press L again, choose Visuals → Unlock Visual, click Unlock at
-  the top of the visual list, or click the "🔒 Locked" badge.
-- The lock is remembered: when you open Phosphene again, it starts with the
+  to another visual, and the pin stays on the new one. Clicking a name in the visual list does the same.
+- "📌 Pinned" appears briefly in the top-right corner, and a pin shows in the
+  window title, in the visual list and next to the pinned visual's name.
+- To unpin, press P again, choose Visuals → Unpin Visual, click Unpin Visual
+  at the top of the Visuals tab, or click the "📌 Pinned" badge.
+- The pin is remembered: when you open Phosphene again, it starts with the
   same visual as soon as music plays (if it is still checked in the visual
   list).
 
@@ -92,9 +228,10 @@ same menu says Unlock.
 
 You can open up to four more windows of visuals. Choose Window → New Window,
 then the visual the window should show: Same as Main Window (⇧⌘N) follows
-whatever the main window shows, or pick any visual for it. To change a
-window's visual later, right-click the picture (or Control-click it) and
-choose another.
+whatever the main window shows, or pick any built-in visual for it. Shows
+can't be chosen for a window: a show always plays in the main window (see
+Shows), and a Same as Main Window window shows it too. To change a window's visual later, right-click the
+picture (or Control-click it) and choose another.
 
 - Move and size it like any window, or drag it to another screen and show
   it full screen there.
@@ -129,7 +266,7 @@ top of the visual list. It shows:
 While it is shown, the visual on screen pauses. To go back, click Close in
 its top-right corner or Back to Visuals in the visual list, press Esc or
 Space, or click a visual in the list: the visual carries on where it was,
-still locked if it was locked.
+still pinned if it was pinned.
 
 Instruments are recognised by macOS's built-in sound recognition, entirely on
 your Mac and only while Analyse Music is shown. No sound is saved or sent.
@@ -184,9 +321,14 @@ Calls that do not use a microphone cannot be identified this way. To keep call
 audio out, choose Audio → Pause Listening before joining, or select a separate
 music app. A selected browser includes audio from all its tabs, including calls.
 
-Other apps that take in sound, such as dictation or a sound recorder, can also
-trigger a pause; playing music on a headset does not. You can turn automatic
-call pausing off in Settings (Pause during calls).
+Recording the screen with macOS's own tool (Shift-Command-5, or QuickTime
+Player's screen recording) is not taken for a call: listening goes on, so you
+can record Phosphene with its sound.
+
+Other apps that take in sound, such as dictation, a sound recorder or another
+screen recording app that uses a microphone, can also trigger a pause; playing
+music on a headset does not. To keep listening while you use one, turn
+automatic call pausing off in Settings (Pause during calls).
 
 ## Settings
 
@@ -209,7 +351,7 @@ checkbox, with a short explanation under it. Changes apply when you click Save.
 - Open Settings Folder: shows where Phosphene keeps its settings.
 
 Window → Keep on Top keeps Phosphene above other windows. Phosphene remembers
-your visuals, your audio source, the lock and its window position for the next
+your visuals, your audio source, the pinned visual and its window position for the next
 time you open it.
 
 ## If something does not work
