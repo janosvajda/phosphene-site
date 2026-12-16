@@ -15,21 +15,38 @@ title: Phosphene
   <img class="shot hero-shot" src="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}" alt="Cyber Folk Art: owls, foxes, eyes, suns and moons on a woven tapestry, with ribbons across it" width="960" height="540">
 </div>
 
-I made Phosphene for myself, because I love listening to music and I like
-having something nice to look at while I do. Play a song in any app and
-Phosphene draws along with it: the bass, the drums, the voice, the quiet bits
-and the loud bits. There are 54 visuals to choose from, and all of them are my
-own artwork: every drawing, every painting and every animation. Some are built
-from maths, some are little cartoons and painted tapestries I drew, and one
-keeps making up new pictures by itself.
+Phosphene is a music visualiser for the Mac. It listens to whatever is playing
+on your Mac, in any app, and draws moving pictures that follow the music in
+real time: the bass, the drums, the voice, and every shift between quiet and
+loud.
+
+What you get:
+
+- **54 visuals.** Every one is original artwork made for Phosphene. Some are
+  generated from mathematics, some are hand-drawn cartoons and painted
+  tapestries, and one composes new pictures continuously as it plays.
+- **Your choice of visuals.** Tick the ones you like and Phosphene moves
+  between them on the beat, or pin a single visual so it stays on screen.
+- **Shows, for presentations and live performances.** A show is a sequence of
+  up to five scenes that you prepare in advance. Each scene is a picture of
+  your own, such as a photo or a logo, with a visual playing over it. During
+  the event you move from scene to scene with the arrow keys, the number keys
+  or a presentation clicker, or each scene can move on by itself after a set
+  time. Keyboard shortcuts let you change scenes while you work in another
+  app, such as your slides or music software.
+- **More windows.** Open up to four more windows, each showing its own visual
+  or following the main one.
+- **Analyse Music.** A view that shows what Phosphene hears in a song: the
+  instruments, the spectrum, the tempo and the loudness.
+- **Any app, or just one.** Phosphene follows everything your Mac plays, or a
+  single app if you prefer, such as Apple Music or Spotify.
 
 Phosphene runs on its own graphics engine and its own music analysis engine,
-which I wrote for it and for the Mac's graphics hardware, so the visuals stay
-smooth and follow the music closely. You can open up to four more windows,
-each with its own visual or following the main one.
+built specifically for it and for the Mac's graphics hardware, so the visuals
+stay smooth and follow the music closely.
 
-It's free. There's no account, no ads and no tracking, and your music never
-leaves your Mac.
+Phosphene is free. It needs no account and has no ads or tracking, and your
+music never leaves your Mac.
 
 ## What's new in 1.4
 
