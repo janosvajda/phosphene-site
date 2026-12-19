@@ -84,11 +84,28 @@ list and Space ticks a box.
 ## Shows
 
 A show is a set of up to 5 scenes, played one after another while you
-present or perform. In each scene, Tiny Equalizer, Waveform Rings, Spectrum
-Mandala, The Conclusionless Approach, From orange to volta or Audio Sphere
-plays over a picture of your own,
-following the music. Shows are kept apart from the visuals: they never take
-turns with them, and they play only when you start one.
+present or perform. Each scene plays a visual over a picture of your own.
+Choose Tiny Equalizer, Waveform Rings, Spectrum Mandala, The Conclusionless
+Approach, From orange to volta, Audio Sphere or one of ten classic
+equalizers. EQ-1 — Signal uses green, amber and red LEDs. EQ-2 — Sapphire
+mirrors blue glass columns. EQ-3 — Tungsten lights rows of amber lamps.
+EQ-4 — Quicksilver pairs silver needles with red peaks. EQ-5 — Ultraviolet
+forms a violet and coral arc.
+EQ-6 — Silk draws a low ribbon that lifts and twists as the sound changes
+from bass on the left to treble on the right. EQ-7 — Studio uses three
+needle meters. EQ-8 — Orbitals uses a grid of discs. EQ-9 — Terrain
+draws the latest sound at the front of a moving landscape. EQ-10 — Frame
+keeps the centre of your picture clear. All ten use the same 64 frequency
+bands and leave the gaps between marks transparent.
+
+Each Studio needle shows the strongest band in its register on a scale
+from −55 to 0 dBFS. The numbers start at −50 and each small tick represents
+1 dB. A full-scale sine wave on both channels is the 0 dBFS reference.
+Negative values show how far the band sits below that reference. The red
+triangles hold recent peaks. Use a dedicated true-peak meter to check for
+clipping.
+
+Shows stay separate from the visual rotation and play only when you start one.
 
 A show always plays in the main window, one show at a time. You can't
 choose a show for one of the more windows, and two shows never play at
@@ -113,8 +130,10 @@ exactly what the main window shows, and moves with it.
 4. Choose the visual, and how far the picture is dimmed: a dimmer picture
    lets soft music show. The main window plays the scene in view while you
    choose.
-5. Click + for another scene (it starts with the same visual, dim and
-   placement), or Delete Scene to take the one in view out.
+5. Click + to add a scene. It keeps the current visual, dimming and
+   placement. Choose a new picture and add any effects you want. Each
+   new scene starts with no effects and Repeat All off. Click Delete Scene
+   to remove the scene in view.
 6. In the Overview tab, give the show a name, and choose:
    - After the last scene: stay on it, or go back to Scene 1.
    - Change between scenes: a quick cut, a short fade (half a second) or a
@@ -129,6 +148,31 @@ exactly what the main window shows, and moves with it.
    picture; the line at the bottom of the window says which still need one.
    Cancel (or Esc) and the window's close button keep the show as it was;
    if you changed something, Phosphene asks first whether to save.
+
+## Image effects in a show
+
+Image effects move the scene's picture itself, under the visual. A scene
+can have up to 10 of them. Your picture file is never changed: the effects
+are only drawn on the screen.
+
+1. In a scene's tab, switch from Picture & Visual to Image Effects.
+2. Click Add Effect… and choose one:
+   - Teleport breaks the picture into clusters that leave towards one edge
+     and come back.
+   - Prism splits the picture's colours apart along a line, in facets.
+   - Fluid Paint Reality lets the picture flow like wet paint.
+   - LED redraws the picture in rows of lit dots.
+   - Folding Panels folds the picture into panels.
+   - Ink Reveal brings the picture out through ink: Marbling, Watercolour
+     or Splatter.
+3. Click an effect in the Effect Stack to change its settings under Effect
+   Settings. Move Up and Move Down change the order, and Remove takes the
+   effect out. The effects play one after another, from the top.
+4. Under Playback, Repeat All is None to play the stack once, or After and
+   a number of seconds to play it again after that long, with the plain
+   picture in between. Effects run until the scene changes.
+5. Click Preview in Main Window to see the draft play in the main window,
+   and Back to editor to return.
 
 ## Playing a show
 

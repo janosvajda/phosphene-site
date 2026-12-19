@@ -4,7 +4,7 @@ The website for Phosphene, a free music visualiser for the Mac: the home page,
 [help](support.md) and the [privacy policy](privacy.md). It's published with
 GitHub Pages at <https://janosvajda.github.io/phosphene-site/>.
 
-Phosphene draws along with whatever your Mac is playing. It has 54 visuals,
+Phosphene draws along with whatever your Mac is playing. It has 67 visuals,
 listens only on your Mac, and has no account, ads or tracking. It can hear all
 sound, or just one app: Apple Music, Spotify, TIDAL, Deezer, Amazon Music, VLC,
 Safari, Chrome or Firefox.

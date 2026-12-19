@@ -22,15 +22,17 @@ loud.
 
 What you get:
 
-- **54 visuals.** Every one is original artwork made for Phosphene. Some are
+- **67 visuals.** Every one is original artwork made for Phosphene. Some are
   generated from mathematics, some are hand-drawn cartoons and painted
-  tapestries, and one composes new pictures continuously as it plays.
+  tapestries, ten are classic equalizers, and one composes new pictures
+  continuously as it plays.
 - **Your choice of visuals.** Tick the ones you like and Phosphene moves
   between them on the beat, or pin a single visual so it stays on screen.
 - **Shows, for presentations and live performances.** A show is a sequence of
   up to five scenes that you prepare in advance. Each scene is a picture of
-  your own, such as a photo or a logo, with a visual playing over it. During
-  the event you move from scene to scene with the arrow keys, the number keys
+  your own, such as a photo or a logo, with a visual playing over it. Image
+  effects such as Prism, Ink Reveal or Folding Panels can set the picture
+  itself in motion. During the event you move from scene to scene with the arrow keys, the number keys
   or a presentation clicker, or each scene can move on by itself after a set
   time. Keyboard shortcuts let you change scenes while you work in another
   app, such as your slides or music software.
@@ -48,16 +50,16 @@ stay smooth and follow the music closely.
 Phosphene is free. It needs no account and has no ads or tracking, and your
 music never leaves your Mac.
 
-## What's new in 1.4
+## What's new in 1.5
 
 <div class="cards">
   <div class="card">
-    <h3>Eight new visuals</h3>
-    <p>Glowing ribbons, a felt-paper landscape, a neon equalizer, a ring of spectrum bars, op-art stripes, a soap bubble's colours, an LED equalizer, and two hummingbirds.</p>
+    <h3>Thirteen new visuals</h3>
+    <p>A white star between mirrored folds, dark water between two chrome mountains under an aurora, a mesh of glowing strings, and ten classic equalizers, from LED columns and needle gauges to a ribbon of silk.</p>
   </div>
   <div class="card">
-    <h3>Shows</h3>
-    <p>Put up to five scenes together to present or perform with. In each one a visual plays over a picture of your own, and you step through them with the arrow keys or a clicker.</p>
+    <h3>Image Effects for Shows</h3>
+    <p>Add up to ten effects to a scene's picture: Teleport, Prism, Fluid Paint Reality, LED, Folding Panels or Ink Reveal. Your original pictures stay untouched.</p>
   </div>
 </div>
 
@@ -101,14 +103,14 @@ music never leaves your Mac.
 ## A few of the visuals
 
 <div class="gallery">
-  <figure><a href="{{ "/assets/screenshots/tiny-equalizer.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/tiny-equalizer.jpg" | relative_url }}" alt="Tiny Equalizer: gold, green and cyan ribbons of light weaving across a spectrum of thin bars" loading="lazy" width="960" height="540"></a><figcaption>Tiny Equalizer <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}" alt="Hummingbirds: a green and a blue hummingbird at a pencil-drawn flower, over a meadow and a pale sun" loading="lazy" width="960" height="540"></a><figcaption>Hummingbirds <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}" alt="Bubbleic Transformations: the colours of a soap bubble, rainbow stripes below blue and amber swirls" loading="lazy" width="960" height="540"></a><figcaption>Bubbleic Transformations <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/hidden-blue-zebra.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hidden-blue-zebra.jpg" | relative_url }}" alt="Hidden Blue Zebra: black and cream stripes swirling into two whirlpools, crossed by electric blue lines" loading="lazy" width="960" height="540"></a><figcaption>Hidden Blue Zebra <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}" alt="The Great Ketchup Debate: an LED equalizer of peach, pink and magenta blocks, mirrored below, on dark blue" loading="lazy" width="960" height="540"></a><figcaption>The Great Ketchup Debate <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}" alt="Boring Is Underrated: a felt-paper landscape, a pale sun in paper rings, cream clouds and brick columns over layered paper waves" loading="lazy" width="960" height="540"></a><figcaption>Boring Is Underrated <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}" alt="The Conclusionless Approach: a neon equalizer of glowing blocks, cyan through violet and magenta to amber, over a wet floor with coloured smoke above" loading="lazy" width="960" height="540"></a><figcaption>The Conclusionless Approach <span class="new">New</span></figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}" alt="From orange to volta: a ring of orange, pink and violet spectrum bars round a starburst, with a mirrored waveform reaching to both edges" loading="lazy" width="960" height="540"></a><figcaption>From orange to volta <span class="new">New</span></figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/tiny-equalizer.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/tiny-equalizer.jpg" | relative_url }}" alt="Tiny Equalizer: gold, green and cyan ribbons of light weaving across a spectrum of thin bars" loading="lazy" width="960" height="540"></a><figcaption>Tiny Equalizer</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}" alt="Hummingbirds: a green and a blue hummingbird at a pencil-drawn flower, over a meadow and a pale sun" loading="lazy" width="960" height="540"></a><figcaption>Hummingbirds</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}" alt="Bubbleic Transformations: the colours of a soap bubble, rainbow stripes below blue and amber swirls" loading="lazy" width="960" height="540"></a><figcaption>Bubbleic Transformations</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/hidden-blue-zebra.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hidden-blue-zebra.jpg" | relative_url }}" alt="Hidden Blue Zebra: black and cream stripes swirling into two whirlpools, crossed by electric blue lines" loading="lazy" width="960" height="540"></a><figcaption>Hidden Blue Zebra</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}" alt="The Great Ketchup Debate: an LED equalizer of peach, pink and magenta blocks, mirrored below, on dark blue" loading="lazy" width="960" height="540"></a><figcaption>The Great Ketchup Debate</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}" alt="Boring Is Underrated: a felt-paper landscape, a pale sun in paper rings, cream clouds and brick columns over layered paper waves" loading="lazy" width="960" height="540"></a><figcaption>Boring Is Underrated</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}" alt="The Conclusionless Approach: a neon equalizer of glowing blocks, cyan through violet and magenta to amber, over a wet floor with coloured smoke above" loading="lazy" width="960" height="540"></a><figcaption>The Conclusionless Approach</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}" alt="From orange to volta: a ring of orange, pink and violet spectrum bars round a starburst, with a mirrored waveform reaching to both edges" loading="lazy" width="960" height="540"></a><figcaption>From orange to volta</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}" alt="Visualised Cactus Void: a violet vortex of cactus sheets round a glowing eye, two round cactuses and a dark pool mirroring it all" loading="lazy" width="960" height="540"></a><figcaption>Visualised Cactus Void</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}" alt="Eight-Bit Might Have Been a Dream: a tunnel of jagged 8-bit arches over a grid floor, in big pixels and four colours" loading="lazy" width="960" height="540"></a><figcaption>Eight-Bit Might Have Been a Dream</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}" alt="The 70s Never Come Back: dreaming women, a whale, a cat and a deer on a soft 70s tapestry" loading="lazy" width="960" height="540"></a><figcaption>The 70s Never Come Back</figcaption></figure>
@@ -123,6 +125,21 @@ music never leaves your Mac.
 </div>
 
 ## Version history
+
+### 1.5 (19 December 2026)
+
+- Thirteen new visuals: Another Corner, Liquid Horizon of Planet Null,
+  Monument and ten classic equalizers, EQ-1 to EQ-10. That makes 67.
+- Image Effects for Shows: up to ten effects on a scene's picture. Choose
+  Teleport, Prism, Fluid Paint Reality, LED, Folding Panels or Ink Reveal.
+  Your pictures are still only read, never changed.
+- The ten equalizers can play over your picture in a show.
+- Plexus and Automatized Hubris follow single notes, the singer and each
+  drum more closely.
+- Music tracking follows overlapping notes, short attacks and held notes
+  separately, and steady background noise moves the picture less.
+- Switching visuals again during a crossfade is smooth.
+- Small fixes.
 
 ### 1.4 (14 December 2026)
 
