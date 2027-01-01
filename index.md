@@ -163,51 +163,27 @@ Select a screenshot to see it at full size.
 
 ### 1.6.0 (2 January 2027)
 
-**22 new visuals bring the total to 89**
+Twenty-two new visuals, 89 in all:
+- Pen Paper Ink Concept 1 to 4: pages of ink drawings, from abstract comic panels and British wildlife to a night concert
+- Dancing Colours A, B, DAX and Blink: paintings that drift, bend and ripple with the music
+- F: Morton's smile is a cube, F: Monochrome Just There and F: Monochrome - Ekecs: zooms into fractals
+- Three Galaxy visuals: Useless, Yet Necessary, A Macaca at Every Galaxy’s Centre? and Cosmic Spectrogram
+- Waveform-Silk, Waveform-Rope, Waveform-Lantern and Waveform-Moons: circles of sound waves
+- EQ-11 Before It Disappeared and EQ 12 - Electronic Butterfly: two watercolour equalizers
+- Neon Monkeys Listen to the Neon Orchestra, and D - Happy warps are happy warps
 
-- The four **Pen Paper Ink Concept** visuals feature ink drawings of
-  abstract comic panels, wildlife and a night concert.
-- In **Dancing Colours A, B, DAX and Blink**, paintings drift, bend and
-  ripple with the music.
-- **F: Morton's smile is a cube**, **F: Monochrome Just There** and
-  **F: Monochrome - Ekecs** explore three different fractals.
-- The three new **Galaxy** visuals are **Useless, Yet Necessary**,
-  **A Macaca at Every Galaxy’s Centre?** and **Cosmic Spectrogram**.
-- **Waveform-Silk**, **Waveform-Rope**, **Waveform-Lantern** and
-  **Waveform-Moons** turn sound waves into moving rings.
-- **EQ-11 Before It Disappeared** and **EQ 12 - Electronic Butterfly**
-  are two new watercolour equalizers.
-- The collection also includes **Neon Monkeys Listen to the Neon Orchestra**
-  and **D - Happy warps are happy warps**.
+New:
+- Shows can have up to 50 scenes. Name them, duplicate them and drag them into order.
+- Generate Show makes a show from your own images, with a visual and two image effects for each one.
+- Each scene can have its own timing and its own transition: a quick cut, a short fade or a slow fade.
+- The screen stays on while a show plays.
+- Change the colours, size and movement of many visuals while they play. In a show, each scene can keep its own choices.
+- Resize sets the window to a ready-made size, such as square, portrait or widescreen.
 
-**Shows with your own pictures**
-
-- **Generate Show** creates a scene for each picture you choose, with
-  a visual and two image effects.
-- A Show can have up to 50 scenes. You can name, duplicate and reorder them.
-- Each scene can wait for your cue or advance on a timer. For each
-  transition, choose a quick cut, a short fade or a slow fade.
-- Press **1** to **9** to jump to any of the first nine scenes.
-- Your screen stays on while a Show plays.
-
-**Visual controls and window sizes**
-
-- You can adjust many visuals as the music plays. In the Show editor,
-  you can save different colours, sizes and other settings for each scene.
-- **Resize** changes the main window to portrait, square or landscape.
-  Press **Command + 0** to restore the size and position it had before
-  you chose a preset.
-- All five Waveform visuals respond more quickly to short notes, drum
-  rolls and changes in a singer’s pitch. Shows that used **Waveform Rings**
-  now play the redesigned **Waveform-Light** automatically.
-
-**Fixes**
-
-- If Phosphene can’t read a saved Show, it tries again the next time
-  you open the **Shows** tab.
-- If an extra window says “not enough memory”, close all extra windows
-  using that visual. Phosphene now tries to load it again when you
-  open it in a new window.
+Improved:
+- Waveform Rings has a new drawing and a new name, Waveform-Light.
+- Keys 1 to 9 go straight to the first nine scenes of a show.
+- Fixes and small improvements.
 
 ### 1.5 (20 December 2026)
 
