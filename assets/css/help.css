@@ -1,0 +1,153 @@
+/* Loaded only by the Help layout, after Primer and the site's shared styles. */
+.help-page {
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+  --divider: #607589;
+  --focus: #ffdf85;
+}
+
+.help-page a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.help-page a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+.help-page :is(a, summary, [tabindex]) {
+  scroll-margin-block: 1rem;
+}
+
+.help-page :focus-visible,
+.help-page [tabindex="-1"]:focus {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}
+
+.skip-guide:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.help-page header a,
+.help-page .skip-guide:focus,
+.help-page nav a,
+.help-examples .card > a {
+  display: inline-block;
+  padding-block: 0.5rem;
+  min-height: 2.75rem;
+}
+
+.help-page nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0.875rem 0 1.25rem;
+}
+
+.help-page .shot {
+  box-sizing: border-box;
+}
+
+.help-examples {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.help-examples .card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.help-examples .shot {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.help-examples .card > a {
+  margin: auto 0 0;
+  align-self: flex-start;
+}
+
+.markdown-body .help-examples h2 {
+  font-size: 1.25rem;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.help-page .feature > * {
+  min-width: 0;
+}
+
+.help-page .feature > a {
+  display: block;
+  border-radius: 12px;
+}
+
+.help-question {
+  border-bottom: 1px solid var(--divider);
+}
+
+.help-question summary {
+  padding-block: 0.75rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.help-question summary:hover {
+  text-decoration: underline;
+}
+
+.help-question[open] summary {
+  margin-bottom: 0.75rem;
+}
+
+/* Keep table semantics at every width and override Primer's light striped rows. */
+.help-page table {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  overflow: visible;
+}
+
+.help-page table thead tr,
+.help-page table tbody tr:nth-child(even) {
+  background: var(--panel);
+}
+
+.help-page table th,
+.help-page table td {
+  border-color: var(--divider);
+  text-align: left;
+  vertical-align: top;
+  padding: 0.5rem 0.75rem;
+}
+
+.help-page table tbody th {
+  font-weight: normal;
+}
+
+@media (max-width: 45rem) {
+  .help-examples,
+  .help-page .feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .help-page table th,
+  .help-page table td {
+    padding: 0.4rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .help-page {
+    --focus: Highlight;
+    --divider: CanvasText;
+  }
+}

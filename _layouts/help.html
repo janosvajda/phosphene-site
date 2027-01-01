@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.github.build_revision }}">
+    <link rel="stylesheet" href="{{ '/assets/css/help.css' | relative_url }}?v={{ site.github.build_revision }}">
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body help-page">
+      <a class="skip-guide" href="#getting-started">Skip to getting started</a>
+      <header>
+        <a href="{{ '/' | relative_url }}"><span aria-hidden="true">← </span>Phosphene home</a>
+      </header>
+      <main aria-labelledby="phosphene-help">
+        {{ content }}
+      </main>
+    </div>
+  </body>
+</html>

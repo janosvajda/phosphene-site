@@ -1,412 +1,394 @@
 ---
+layout: help
+lang: en-GB
 title: Phosphene Help
-description: "Getting started with Phosphene 1.6.0, choosing an audio source, making Shows and using keyboard shortcuts."
+description: "Choose a visual, make a Show with your pictures, use a projector and get help with audio and playback in Phosphene for Mac."
 permalink: /support/
 ---
 
-<p class="back"><a href="{{ "/" | relative_url }}">← Phosphene</a></p>
+<h1 id="phosphene-help" tabindex="-1">Phosphene Help</h1>
 
-# Phosphene Help
+Phosphene turns the music playing on your Mac into moving pictures in real time.
 
-Phosphene 1.6.0 draws in time with the music on your Mac. Choose from
-89 visuals, let your favourites take turns or make a Show with your own
-pictures. Phosphene is free, with no account, advertising or tracking.
+<nav class="help-topics" aria-label="Help topics">
+  <a href="#getting-started">Getting started</a>
+  <a href="#visuals">Visuals</a>
+  <a href="#shows">Shows</a>
+  <a href="#windows-and-displays">Windows and displays</a>
+  <a href="#audio">Audio</a>
+  <a href="#settings">Settings</a>
+  <a href="#keyboard-shortcuts">Shortcuts</a>
+  <a href="#troubleshooting">Troubleshooting</a>
+  <a href="#getting-help">Get help</a>
+  <a href="#privacy">Privacy</a>
+</nav>
 
-## What you need
+<div class="cards help-examples">
+  <div class="card">
+    <h2>What is a visual?</h2>
+    <img class="shot" src="{{ "/assets/screenshots/waveform-silk.jpg" | relative_url }}" width="960" height="600" alt="Waveform-Silk forms a ring of pink ribbons against a black background.">
+    <p>Phosphene uses mathematical formulas to draw each visual in real time, without stored images or bitmaps. The movement follows the rhythm and dynamics of any kind of music.</p>
+    <a href="#visuals">Choose a visual <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="card">
+    <h2>What is a Show?</h2>
+    <img class="shot" src="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}" width="640" height="360" alt="The same pink ring surrounds a red sailboat on a mountain lake.">
+    <p>A Show is a sequence of scenes you create and save. Each scene pairs one of your pictures with a visual. Here the pink ribbons from Waveform-Silk move over a photo of a sailboat.</p>
+    <a href="#shows">Make a Show <span aria-hidden="true">→</span></a>
+  </div>
+</div>
 
-A Mac with Apple silicon and macOS 14.2 or newer.
+<div id="what-you-need"></div>
 
-## Getting started
+<h2 id="getting-started" tabindex="-1">Getting started</h2>
 
-1. Play some music in any app.
-2. Open Phosphene.
-3. When macOS asks, allow System Audio Recording. Phosphene uses it only to
-   hear the sound. It never records the screen or the microphone, and it never
-   saves audio.
+Phosphene 1.6.0 requires a Mac with Apple silicon and macOS 14.2 or later.
 
-A white line across the window means Phosphene is listening. While no sound
-comes, the line slowly brightens and dims, and after a few seconds a short
-message under it says what to do, for example "Play some music on your Mac".
-Visuals start as soon as sound arrives and change by themselves every 20 to 40
-seconds.
+1. Play music in your usual app and open Phosphene.
+2. When macOS asks, allow **System Audio Recording**. Phosphene uses the
+   sound to draw the visuals. It never saves the audio or records your
+   screen or microphone.
+3. Press **Command + B**. Choose **Visuals** to explore the built-in visuals or
+   **Shows** to combine them with your own pictures.
 
-Press ⌘B to explore the visuals. Click a name to see it and press P to
-keep it on screen. To start with your own pictures, choose Visuals →
-Generate Show… and select a few JPEG or PNG files.
+When there’s no music, a white line gently brightens and dims while
+Phosphene waits for sound. After a few seconds, a message below the
+line tells you what to check.
 
-## Keys
+<div id="choosing-visuals"></div>
 
-- Space, Right Arrow or Page Down (⌘N): next visual (in a show: next
-  scene)
-- Left Arrow or Page Up (⌘[): previous visual (in a show: previous
-  scene). It goes back through the last 20 visuals, each as it looked;
-  Next then comes forward through them again
-- Two-finger swipe on the trackpad (or a Magic Mouse) over the picture:
-  right for the previous visual, left for the next, as in Safari (when
-  Swipe between pages is on in System Settings)
-- P (⌘P): pin or unpin the current visual
-- S: Stop. Phosphene's picture fades out; press S again to bring the
-  visuals back. The music is still followed, so they return in time
-- F (⌃⌘F): full screen on or off
-- ⌘B: show the visual list
-- ⌘0 restores the main window after using Resize
-- ⌥⌘A: Analyse Music
-- ⌘J: show or hide the controls of the visual on screen
-- ⇧⌘N: new window showing the same visual as the main window
-- ⌘,: open Settings
-- 1 to 9: in a show, go to that scene
-- Esc: close the visual list, or leave full screen
-- ⌘W: close the front window (closing the main window quits)
-- ⌘Q: quit
+<h2 id="visuals" tabindex="-1">Visuals</h2>
 
-Every action is also in the menus.
+Click **Visuals** in the title bar or press **Command + B** to browse all 89 visuals.
+Phosphene remembers which ones you’ve ticked, even after you quit.
 
-## Choosing visuals
+- Click a name to play that visual now, even if its box is unticked.
+- Ticking a visual adds it to the rotation and plays it straight away.
+  This ends any Show in progress.
+- Use **All Visuals** to select or clear the whole list.
+- Press **Space** to skip to the next visual or **Left Arrow** to go back.
+  You can revisit the last 20 visuals.
 
-While you move the mouse, a Visuals tab shows in the middle of the left edge
-of the window. Click it to open the visual list; while the list is open, the
-tab sits on its edge, and a second click closes it. A click on the picture
-also closes the list. You can also click the
-Visuals button at the top left of the window (click it again to close the
-list), or choose Visuals → Show Visuals (⌘B). The list stays while the pointer
-is over it, and slides away by itself a few seconds after. Esc closes it at
-once. With Keyboard navigation turned on (System Settings →
-Keyboard) or VoiceOver, ⌘B also puts the keyboard in it: Tab moves through the
-list and Space ticks a box.
+Press **Esc** or click the picture to close the list. With VoiceOver or
+Keyboard Navigation on, use **Tab** to move through the list and
+**Space** to tick or untick a box.
 
-- At the top of the list are Analyse Music and New Window.
-- The list has two tabs: Visuals, for the visuals that come with Phosphene,
-  and Shows, for your shows (see Shows below). At the top of the Visuals tab,
-  a line says how many visuals take turns (or which one is pinned), next to
-  the Pin Visual button.
-- The checkboxes choose which built-in visuals take turns. Shows have no
-  checkbox: they never take turns with the visuals.
-- Click a name to show that visual right away, even if it is unchecked. With
-  no music playing, it starts as soon as sound arrives.
-- All Visuals checks every built-in visual, or clears them all if
-  all are checked.
-- If nothing is checked, Phosphene shows only the listening line.
-- When a new visual comes on, its name shows for a moment in the bottom-left
-  corner. Click it to open the visual list.
+By default, most visuals play for 20–40 seconds, Generative for 25–50
+seconds and the four Pen Paper Ink visuals for 30–60 seconds. Phosphene
+may wait a little longer for the next beat.
 
-## Shows
+### Pinning a visual
 
-A Show is a sequence of scenes you prepare for a DJ set, gig or party.
-Each scene pairs your own photo, logo or artwork with a visual that
-reacts in real time to the music playing on your Mac.
+To keep one visual on screen, press **P**. Press **P** again to resume
+automatic changes. You can also right-click a name and choose **Play and Pin**.
 
-Put the Show on a projector or TV. Switch scenes as you mix or let
-them play on a loop.
+If you switch visuals while pinned, the pin moves to the new visual.
+When you reopen Phosphene, your pinned visual starts with the music
+if it’s still ticked. Only individual visuals can be pinned.
 
-## Generate a show from images
+### Adjusting a visual
+
+Choose **Visuals → Adjust Visual** (**Command + J**) or click the sliders
+in the bottom-right corner when available. The controls depend on the
+visual. Try changing the colours or line thickness.
+
+Press **Esc** or **Command + J** to close the panel. In **Visuals**, you can
+also click the picture outside the panel. Your changes last until you
+quit or click **Reset**.
+
+<h2 id="shows" tabindex="-1">Shows</h2>
+
+Prepare a sequence of pictures and visuals for a DJ set, gig or party.
+Play it on your Mac or [use a projector or TV](#use-a-projector-or-tv).
+You can save up to **10 Shows**, each with a maximum of **50 scenes**.
+
+### Generate a Show from images
 
 <div class="feature">
   <a href="{{ "/assets/screenshots/show-pictures.jpg" | relative_url }}">
-    <img class="shot" src="{{ "/assets/screenshots/show-pictures.jpg" | relative_url }}" alt="Five pictures selected in the Generate Show window" width="660" height="510" loading="lazy">
+    <img class="shot" src="{{ "/assets/screenshots/show-pictures.jpg" | relative_url }}" alt="View the Generate Show screenshot with five pictures selected." width="660" height="510" loading="lazy">
   </a>
   <div>
-    <h3>1. Choose your pictures</h3>
-    <p>Choose <strong>Visuals → Generate Show…</strong>. Select up to 50 JPEG or PNG pictures and click <strong>Continue</strong>.</p>
-    <p>If you choose a folder, select the pictures you want from the list and click <strong>Generate Show</strong>.</p>
+    <h4>1. Choose your pictures</h4>
+    <p>Choose <strong>Visuals → Generate Show…</strong>. Select your pictures or a folder, then click <strong>Continue</strong>. You can use up to 50 JPEG or PNG files, each up to 10 MB and 50 megapixels.</p>
+    <p>If you choose a folder, Phosphene lists the first 1,000 pictures in filename order and skips subfolders. Select the pictures you want and click <strong>Generate Show</strong>.</p>
   </div>
 </div>
 
 <div class="feature">
   <a href="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}">
-    <img class="shot" src="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}" alt="Five scenes in the Show editor with the red sailboat selected" width="1024" height="640" loading="lazy">
+    <img class="shot" src="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}" alt="View the Show editor screenshot with the red sailboat selected as scene 3 of 5." width="1024" height="640" loading="lazy">
   </a>
   <div>
-    <h3>2. Arrange the scenes</h3>
-    <p>Phosphene makes one scene per picture in filename order. It picks a visual and two image effects at random for each scene.</p>
-    <p>Drag scenes to reorder them. Select a scene to change its visual or effects.</p>
+    <h4>2. Arrange the scenes</h4>
+    <p>Phosphene creates one scene per picture in filename order. It picks a visual and two image effects at random for each scene.</p>
+    <p>Drag scenes to reorder them. To name a scene, select it and type in the <strong>Scene name</strong> field below the preview.</p>
+    <p>In the menu beside <strong>Scenes</strong>, choose <strong>Duplicate Scene</strong>, <strong>Move Earlier</strong> or <strong>Move Later</strong>. The minus button (<strong>Delete Scene</strong>) removes the selected scene.</p>
   </div>
 </div>
 
 <div class="feature">
   <a href="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}">
-    <img class="shot" src="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}" alt="Pink waves over the sailboat as the scene plays" width="640" height="360" loading="lazy">
+    <img class="shot" src="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}" alt="View the scene preview with Waveform-Silk over the sailboat photo." width="640" height="360" loading="lazy">
   </a>
   <div>
-    <h3>3. Try it with music</h3>
-    <p>Play a song on your Mac and click <strong>Preview in Main Window</strong>. When you’re ready, click <strong>Back to editor</strong>, name your Show and click <strong>Save</strong>.</p>
+    <h4>3. Try it with music</h4>
+    <p>Click <strong>Preview in Main Window</strong>. Play a song to see how the visuals respond, or rehearse timed changes in silence. Click <strong>Back to editor</strong> and name your Show.</p>
+    <p>Clicking <strong>Save</strong> normally starts the Show at Scene 1. Anyone watching a screen that mirrors the main window will see it too.</p>
   </div>
 </div>
 
-To start from scratch, choose **Visuals → New Show…**. Click **Choose Image…**,
-pick a visual and use **+** to add more scenes.
+To add pictures one at a time, choose **Visuals → New Show…**. Click
+**Choose Image…**, pick a visual and use the plus button to add another scene.
 
-## Playing a show
+<div id="image-effects-in-a-show"></div>
 
-Press **⌘B**, open **Shows** and click your Show’s name.
+### Customise a scene
 
-- Press **→** or **←** to change scenes, or use a presentation clicker.
-- Press **S** to fade to black and again to bring the picture back.
-- To end the Show, choose a visual in the **Visuals** tab.
+- Choose one of 37 visuals that leave room for your picture. Click the
+  sliders button (**Adjust visual in preview**) beside **Visual**. Click
+  **Back to editor** and **Save** to keep your changes. Adjustments with
+  **Command + J** during playback are temporary.
+- Under **Placement**, choose **Fit** to show the whole picture, **Fill**
+  to crop it to the screen or **Stretch** to change its proportions.
+  Use **Dim image** to make the visual stand out.
 
-To loop the Show, choose a time under **Next scene after** and select
-**Back to Scene 1** under **After last scene**. The timer pauses during
-silence. Choose **Manually** to change scenes yourself.
+<details class="help-question">
+  <summary>Set the timing and transition for one scene</summary>
+  <p>Set <strong>Next scene after</strong> and <strong>Transition</strong> at the top of the editor for the whole Show. Below the preview, choose <strong>Same as Show</strong> to use those settings or change either one for this scene only.</p>
+  <p>Under <strong>Next scene after</strong>, pick a time or choose <strong>Custom…</strong> to enter a duration from 10 seconds to 10 minutes. Choose <strong>Manually</strong> to wait for your cue.</p>
+  <p>Use <strong>Comes on with</strong> to choose how the scene appears. Pick <strong>Quick cut</strong>, <strong>Short fade</strong> or <strong>Slow fade</strong>.</p>
+</details>
 
-## Use a projector or TV
+<details class="help-question">
+  <summary>Add, reorder or repeat image effects</summary>
+  <p>To animate the picture behind the visual, click <strong>Add Effect…</strong> under <strong>Image Effects</strong>. Each scene can have up to 10 effects.</p>
+  <p>Effects play one at a time from top to bottom. Select an effect to adjust its settings or use the up and down arrows to move it.</p>
+  <p>To repeat the sequence, set <strong>Repeat All</strong> to <strong>After</strong>. Choose a delay of 0 to 120 seconds between the last effect and the first.</p>
+</details>
 
-Connect it as a second display. Choose **Window → New Window → Same as Main Window**,
-drag the new window onto that display and press **F** for full screen.
+### Playing a Show
 
-While using your DJ software, hold **⌃⌥⌘** and press **→** or **←**
-to change scenes without switching apps.
+To play a saved Show, press **Command + B**, open **Shows** and click its name.
+Only one Show can play at a time, even if you have several windows open.
 
-## Image effects in a show
+- To change scenes **as you perform**, leave **Next scene after** on
+  **Manually**. Use the **Right Arrow** and **Left Arrow** keys or a presentation clicker. Press
+  **1** to **9** to jump to one of the first nine scenes.
+- To **play on a loop**, choose a time under **Next scene after** in
+  the editor and select **Back to Scene 1** under **After last scene**.
+  A scene set to **Manually** will still wait for you.
 
-The visual follows the music. Image effects move the picture behind it.
-Click **Add Effect…** to try one. Effects play from top to bottom.
-Use **Repeat All** to play them again.
+In a saved Show, the timer pauses during silence and while **Analyse Music**
+is open. When the timer runs out, Phosphene waits up to two seconds for a beat.
 
-## Changing or deleting a show
+Press **S** (**Stop**) to fade to black and pause the timer. Press **S**
+again to resume. Phosphene keeps the display awake throughout the Show,
+even while the screen is black.
 
-Click the pencil under a Show’s name to edit it or the bin to delete it.
-Phosphene saves the location of your pictures, so keep them available
-when you play the Show. Deleting a Show leaves your pictures untouched.
+To control the Show from another app, hold **Control, Option and Command**
+and press **Right Arrow**, **Left Arrow**, **1** to **9** or **S**. For a reminder
+of the playback keys, click **Shortcuts** in the Show editor.
 
-## Pinning a visual
+To end the Show, choose a visual in the **Visuals** tab.
 
-Normally the visuals change by themselves. To keep the one on screen, press P,
-choose Visuals → Pin Visual, or click Pin Visual at the top of the Visuals tab.
-To play another visual and pin it at once, right-click its name in the visual
-list (or Control-click it) and choose Play and Pin; on the pinned visual the
-same menu says Unpin.
+### Changing or deleting a Show
 
-- Pin Visual needs a visual on screen: while nothing plays yet (only the
-  listening line), it is greyed out. A pin from last time can always be
-  taken off.
-- Shows cannot be pinned: they move on only with their keys, so P does
-  nothing while a show plays. A visual pinned before the show stays pinned.
-- While pinned, the visual stays until you unpin it.
-- Next Visual (Space) and Previous Visual (Left Arrow) still work: they move
-  to another visual, and the pin stays on the new one. Clicking a name in the visual list does the same.
-- "📌 Pinned" appears briefly in the top-right corner, and a pin shows in the
-  window title, in the visual list and next to the pinned visual's name.
-- To unpin, press P again, choose Visuals → Unpin Visual, click Unpin Visual
-  at the top of the Visuals tab, or click the "📌 Pinned" badge.
-- The pin is remembered: when you open Phosphene again, it starts with the
-  same visual as soon as music plays (if it is still checked in the visual
-  list).
+On the **Shows** tab, right-click a Show’s name and choose **Edit…** or
+**Delete…**. You can also use the pencil or bin under its name.
+Phosphene remembers where your pictures are. If they’re on
+an external drive, connect it before the event. Deleting a Show leaves
+your pictures untouched.
 
-## Preview a phone or video size
+<h2 id="windows-and-displays" tabindex="-1">Windows and displays</h2>
 
-Click Resize beside Visuals in the title bar or choose Window → Resize.
-Choose Portrait (9:16), Square (1:1) or Landscape (16:9) to change the
-window straight away. A tick shows the current shape. If you drag the
-window to a different shape, none of the three is ticked.
+Press **F** to enter full screen and **Esc** to leave it. Choose
+**Window → Keep on Top** to keep Phosphene above other windows.
 
-For a phone, choose iPhone or Android and select a model. Portrait and
-Landscape now show that phone’s dimensions and turn the preview without
-changing the model. The sizes are in screen points. Android sizes are
-examples and can vary with the phone’s display settings.
+<h3 id="use-a-projector-or-tv" tabindex="-1">Use a projector or TV</h3>
 
-For a specific pixel size, choose Resize → Video Sizes. Each entry shows
-the width followed by the height. The available sizes are 720 × 1280,
-1080 × 1920, 1000 × 1500, 1080 × 1350, 1080 × 1080 and 1920 × 1080 px.
+1. Connect the projector or TV to your Mac.
+2. Open **System Settings → Displays**, select the projector or TV and
+   set **Use as** to **Extended display**.
+3. In Phosphene, choose **Window → New Window → Same as Main Window**
+   or press **Shift + Command + N**.
+4. Drag the new window onto the second display and press **F** for full screen.
 
-Video Sizes ticks the selected resolution. Choosing a shape switches
-from that resolution to the new shape. Phosphene fits the picture to
-the available screen space, even if you move it to a smaller display.
-The title bar is outside the picture.
+Your audience sees the visual or Show while you keep your music app
+and controls on your Mac.
 
-- Adaptive starts each preview session. Your framing choice stays in
-  effect as you switch sizes. In Adaptive, Phosphene draws into the chosen
-  shape and adjusts the layout. For example, Studio stacks its three dials
-  on a phone in portrait orientation.
-- Fit shows the original 16:9 picture with margins. Crop to Fill enlarges the
-  original picture and trims its edges. A Show picture keeps its own placement.
-- A mirror fits the main picture to its display. Analyse Music is always
-  shown whole. In a small window its text stays large enough to read, and
-  the smallest leave out the last of the values under Sound.
-- Only the main window changes. Other windows and full screen keep their
-  usual framing. Leave full screen to choose a size.
-- Press ⌘0 or choose Restore Previous Size to return to the size and position
-  from before the first preset. This also works after dragging a window edge
-  to end the preview.
-- Choose Phosphene Default for the usual 1024 × 576 picture area.
+### More windows
 
-## More windows
+Open up to four extra windows from **Window → New Window**. Choose
+a different visual for each or **Same as Main Window** to mirror the
+main picture. A Show plays in the main window and its mirrors.
 
-You can open up to four more windows of visuals. Choose Window → New Window,
-then the visual the window should show: Same as Main Window (⇧⌘N) follows
-whatever the main window shows, or pick any built-in visual for it. Shows
-can't be chosen for a window: a show always plays in the main window (see
-Shows), and a Same as Main Window window shows it too. To change a window's visual later, right-click the
-picture (or Control-click it) and choose another.
+Right-click an extra window to change its visual. Mirroring uses less
+power than drawing a different visual in each window.
 
-- Move and size it like any window, or drag it to another screen and show
-  it full screen there.
-- To show it full screen, click its green button, choose View → Enter Full
-  Screen, or press F while it is in front. Esc leaves full screen.
-- Close it with its close button or ⌘W.
-- With four windows open, New Window is greyed out until you close one.
-- These windows are not kept when you quit: next time Phosphene opens with
-  its main window only.
-- Each window with a visual of its own makes your Mac work about as hard as
-  another Phosphene. Windows showing the same visual as the main window cost
-  almost nothing.
+<div id="preview-a-phone-or-video-size"></div>
 
-## Analyse Music
+### Resize the main window
 
-Analyse Music shows what Phosphene hears, in place of the visuals. Open it
-with Audio → Analyse Music (⌥⌘A), or with the Analyse Music button at the
-top of the visual list. It shows:
+Leave full screen and click **Resize** in the title bar or choose
+**Window → Resize**. Only the main window changes.
 
-- Instruments: the instruments and voices heard now, such as Vocals, Drums,
-  Electric guitar or Piano, with a line under each showing how sure macOS
-  is. A name appears about a second after the instrument starts and fades
-  soon after it stops. The names are approximate: in a dense mix an
-  instrument can be missed or named as a similar one, and unusual voices may
-  not be recognised as singing.
-- Spectrum: how loud each part of the sound is, from the deepest bass
-  (20 Hz) to the highest treble (20 kHz), with the recent peaks marked.
-- Sound: the music's tempo, loudness, beat, bass, mids and treble, drum
-  hits, the singer's note, brightness, how much the sound is changing, and
-  stereo width. The tempo appears after a few bars of music with drums.
+- Choose **Portrait** (9:16), **Square** (1:1) or **Landscape** (16:9).
+- Choose an **iPhone** or **Android** model to preview its screen shape.
+  **Portrait** and **Landscape** then rotate that phone.
+- Choose **Video Sizes** for a specific resolution. Phosphene scales
+  the preview down if it won’t fit on your display.
 
-While it is shown, the visual on screen pauses. To go back, click Close in
-its top-right corner or Back to Visuals in the visual list, press Esc or
-Space, or click a visual in the list: the visual carries on where it was,
-still pinned if it was pinned. In a show, Space and the arrow keys also
-only go back the first time, to the scene you left; press again to change
-scene. The keys 1 to 9 go straight to a scene.
+**Adaptive** rearranges the visual to fit the window. **Fit** shows the
+whole 16:9 picture with margins. **Crop to Fill** trims the edges to
+fill the window. Your choice carries over when you switch sizes.
 
-Instruments are recognised by macOS's built-in sound recognition, entirely on
-your Mac and only while Analyse Music is shown. No sound is saved or sent.
+Choose **Restore Previous Size** (**Command + 0**) to return to the size and
+position the window had before you chose the first preset. This works
+even if you’ve tried several sizes.
 
-## Choosing what Phosphene listens to
+**Phosphene Default** sets the picture area to 1024 × 576.
 
-By default Phosphene hears every app. Use the Audio menu to change that:
+<div id="choosing-what-phosphene-listens-to"></div>
 
-- All Sound: listen to everything your Mac plays, from every app at once.
-- An app's name: listen only to that app, for example your music player, so a
-  video or a call elsewhere does not move the visuals. The menu lists the
-  supported apps that are running (see below): under Playing Now those
-  playing at this moment, under Not Playing the others. If macOS does not
-  say in time what is playing, they are all under Apps. Your chosen app stays
-  in the list, and if it is not running, Phosphene waits and starts listening
-  when it opens.
-- Pause Listening: stop listening. While paused, the same item reads Resume
-  Listening and starts listening again.
-- Retry Listening: start listening again after a problem.
-- Audio Permission…: explains why Phosphene needs to hear the sound, and lets
-  you allow it, or open System Settings to allow it there.
+<h2 id="audio" tabindex="-1">Audio</h2>
 
-The window title shows the current visual, what Phosphene listens to, and
-whether it is listening or paused.
+By default, **Audio → All Sound** follows everything playing on your Mac.
+To follow just your music player, open it and choose its name in the
+**Audio** menu. The window title shows your audio source. Phosphene
+uses the same source the next time you open the app.
 
-## Supported apps
+Choose **Audio → Pause Listening** to stop listening. Choose
+**Resume Listening** to start again.
 
-You can listen to one of these apps on its own:
+### Supported apps
 
-- Music players: Apple Music, Spotify, TIDAL, Deezer, Amazon Music, VLC
-- Browsers: Safari, Google Chrome, Firefox
+You can select Apple Music, Spotify, TIDAL, Deezer, Amazon Music, VLC,
+Safari, Google Chrome or Firefox. Selecting a browser includes all its tabs.
 
-Sound from any other app is heard with All Sound. A browser is heard as a
-whole: music in one tab and a video in another are heard together.
+The menu lists supported apps that are open. If you close the selected
+app, Phosphene waits for you to reopen it. For other apps, including DJ
+software, use **All Sound**.
 
-## Paused during a call
+### Paused during a call
 
-When the window title says “Paused during a call”, Phosphene has paused
-listening automatically. It resumes when the call ends. If you paused
-listening yourself, choose Audio → Resume Listening.
+Phosphene pauses when it detects a call and resumes afterwards. Dictation
+or another app using the microphone can also trigger a pause. To keep
+the visuals running, turn off **Pause during calls** in Settings.
 
-Phosphene uses audio input activity reported by macOS to detect calls.
-Dictation can also trigger a pause. To keep the visuals running while you
-use a microphone, turn off Pause during calls in Settings.
+Call detection can miss calls. To keep a conversation out of the visuals,
+choose **Audio → Pause Listening** before joining.
 
-Detection can take a moment and may miss calls that don’t use a microphone.
-To keep call audio out, choose Audio → Pause Listening before joining or
-select a separate music app. Selecting a browser includes all its tabs.
+### Analyse Music
 
-## Settings
+Choose **Audio → Analyse Music** (**Option + Command + A**) to see what Phosphene hears.
 
-Open Phosphene → Settings… (⌘,). Each setting is a choice from a list or a
-checkbox, with a short explanation under it. Changes apply when you click Save.
+- **Instruments** shows the voices and instruments macOS recognises.
+  The line under each name shows how confident it is. It can miss
+  instruments in a busy mix.
+- **Spectrum** shows the strength of each frequency, from bass to treble.
+- **Sound** shows the tempo, beat, loudness, pitch and stereo width.
+  Tempo can take a few bars to appear.
 
-- Visual quality: how sharp the picture is (Low, Standard, High or Very High).
-  Lower is lighter on older Macs and on the battery.
-- Frame rate: how smoothly the visuals move. 30 fps uses the least power;
-  Display refresh rate is the smoothest.
-- Each visual stays: how long a visual stays before the next one, for example
-  20 s to 40 s. Phosphene picks a random time in this range and changes on a
-  beat. If you choose a longest time shorter than the shortest, or the other
-  way round, the other one changes to match.
-- Pause during calls is on by default. Phosphene pauses listening when it
-  detects a call and resumes afterwards.
-- Gentler effects: fewer flashes, camera jumps and fast motion.
-- Reset Defaults: puts every choice back to the original setting. The
-  window stays open; click Save to keep them, or Cancel to keep what you had.
-- Open Settings Folder: shows where Phosphene keeps its settings. The
-  window stays open, with your choices still to be saved.
+Press **Esc** to return to the visual or Show where you left it.
 
-Window → Keep on Top keeps Phosphene above other windows. Phosphene remembers
-your visuals, your audio source, the pinned visual and its window position for the next
-time you open it.
+<h2 id="settings" tabindex="-1">Settings</h2>
 
-## If something does not work
+Open **Phosphene → Settings…** (**Command + comma**). Click **Save** to apply changes.
 
-If a saved show is missing from the list after a temporary problem reading
-its settings, close the Shows tab and open it again. Phosphene will try
-to read the settings again.
+- Lower **Visual quality** or **Frame rate** to reduce power use.
+  Higher quality gives a sharper picture. Higher frame rates smooth out motion.
+- Use **Each visual stays** to set the usual time between automatic
+  changes. Shows have their own timers.
+- Turn on **Gentler effects** to reduce flashes and sudden movement.
+  Some flashes remain. This setting cannot guarantee safety for
+  photosensitive viewers.
+- **Pause during calls** is on by default.
+- Choose **Reset Defaults** and click **Save** to restore the original
+  settings. **Open Settings Folder** shows the files in Finder.
 
-If an extra window says “not enough memory”, it shows the main picture.
-Close any windows you no longer need, then right-click the affected
-window and choose the visual again. You can also close all extra windows
-using that visual and open it again from Window → New Window.
+<div id="keys"></div>
 
-The visuals do not react to the music:
+<h2 id="keyboard-shortcuts" tabindex="-1">Keyboard shortcuts</h2>
 
-1. Read the message under the white line: it says what Phosphene is waiting
-   for, such as music in the chosen app or the permission to hear it.
-2. Check that music is playing and that the window title says Listening.
-3. In the Audio menu, check that the right source is chosen (All Sound, or
-   the app that is playing).
-4. Choose Audio → Retry Listening.
-5. Open System Settings → Privacy & Security → Screen & System Audio Recording,
-   and make sure Phosphene is allowed under System Audio Recording Only.
-   Quit and reopen Phosphene after allowing it.
+Mac menus use **⌘** for Command, **⇧** for Shift, **⌥** for Option and **⌃** for Control.
 
-The window title says "Silent": the app plays, but only silence arrives. It
-may be muted (a muted video, or its volume at zero); unmute it. Otherwise,
-allow Phosphene as in step 5 above, then choose Audio → Retry Listening.
+<table aria-labelledby="keyboard-shortcuts">
+  <thead>
+    <tr><th scope="col">Action</th><th scope="col">Keys</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Open or close the visual list</th><td>Command + B</td></tr>
+    <tr><th scope="row">Next visual or scene</th><td>Space, Right Arrow, Page Down or Command + N</td></tr>
+    <tr><th scope="row">Previous visual or scene</th><td>Left Arrow, Page Up or Command + left bracket</td></tr>
+    <tr><th scope="row">Pin or unpin a visual</th><td>P or Command + P</td></tr>
+    <tr><th scope="row">Adjust a visual</th><td>Command + J</td></tr>
+    <tr><th scope="row">Jump to a scene in a Show</th><td>1 to 9</td></tr>
+    <tr><th scope="row">Fade to black or bring the picture back</th><td>S</td></tr>
+    <tr><th scope="row">Enter or leave full screen</th><td>F or Control + Command + F</td></tr>
+    <tr><th scope="row">Close the list or leave full screen</th><td>Esc</td></tr>
+    <tr><th scope="row">Mirror the main window</th><td>Shift + Command + N</td></tr>
+    <tr><th scope="row">Restore the window size and position from before the first preset</th><td>Command + 0</td></tr>
+    <tr><th scope="row">Analyse Music</th><td>Option + Command + A</td></tr>
+    <tr><th scope="row">Open Settings</th><td>Command + comma</td></tr>
+    <tr><th scope="row">Close the front window</th><td>Command + W</td></tr>
+    <tr><th scope="row">Quit Phosphene</th><td>Command + Q or close the main window</td></tr>
+  </tbody>
+</table>
 
-Some protected media, such as certain streaming video, cannot be heard by any
-app. That is a macOS limit, not a fault in Phosphene.
+If **Swipe between pages** is on in System Settings, swipe left over
+the picture for the next visual or scene and right for the previous one.
 
-macOS did not ask for permission: choose Audio → Audio Permission…, or allow
-Phosphene in System Settings as in step 5 above.
+<div id="if-something-does-not-work"></div>
 
-The visuals flash too much: turn on Gentler effects in Settings. It reduces
-flashes and motion but cannot guarantee safety for photosensitive viewers.
+<h2 id="troubleshooting" tabindex="-1">Troubleshooting</h2>
 
-Phosphene uses too much power or runs slowly: lower Visual quality or the
-Frame rate in Settings.
+<details class="help-question">
+  <summary>I see a white line or the visuals aren’t moving</summary>
+  <p>Check the message below the white line. It tells you what Phosphene is waiting for.</p>
+  <ol>
+    <li>Play a song and check that the player is unmuted. If the title says <strong>Silent</strong>, Phosphene is receiving silence from the selected app.</li>
+    <li>Choose <strong>Audio → All Sound</strong> or select the app playing the music. If listening is paused, choose <strong>Audio → Resume Listening</strong>.</li>
+    <li>Press <strong>Command + B</strong>, open <strong>Visuals</strong> and tick at least one visual.</li>
+    <li>Choose <strong>Audio → Retry Listening</strong>. If macOS hasn’t asked for permission, choose <strong>Audio → Audio Permission…</strong>.</li>
+  </ol>
+  <p>You can also allow Phosphene in <strong>System Settings → Privacy &amp; Security</strong> under <strong>Screen &amp; System Audio Recording</strong>. Check <strong>System Audio Recording Only</strong>, then quit and reopen Phosphene. Some protected videos block audio capture.</p>
+</details>
 
-To start fresh, choose Reset Defaults in Settings. To remove everything
-Phosphene saved, quit it and delete the files shown by Open Settings Folder.
+<details class="help-question">
+  <summary>A Show or picture is missing</summary>
+  <p>If a saved Show is missing, close and reopen the <strong>Shows</strong> tab to reload the list.</p>
+  <p>If a picture is missing, the scene can still play its visual. Reconnect the drive or edit the scene and click <strong>Choose Image…</strong>. Every scene needs a picture Phosphene can open before you can save the Show again.</p>
+</details>
 
-## Getting help
+<details class="help-question">
+  <summary>An extra window says “not enough memory”</summary>
+  <p>Close any extra windows you don’t need. Right-click the affected window and choose the visual again. You can also close every extra window using that visual and reopen it from <strong>Window → New Window</strong>.</p>
+</details>
 
-Report a problem or ask a question at
-<https://github.com/janosvajda/phosphene-site/issues>
-(in the app: Help → Report a Problem…).
+<details class="help-question">
+  <summary>Phosphene runs slowly or uses too much power</summary>
+  <p>Lower <strong>Visual quality</strong> or <strong>Frame rate</strong> in Settings. If several screens need the same picture, use <strong>Same as Main Window</strong>.</p>
+</details>
 
-Please include your macOS version, your Mac model, the Phosphene version
-(Phosphene → About Phosphene), and what you did before the problem appeared.
-Issues there are public: do not post recordings, personal details or anything
-private.
+<h2 id="getting-help" tabindex="-1">Getting help</h2>
 
-## Privacy
+Choose **Help → Report a Problem…** or [report a problem on GitHub](https://github.com/janosvajda/phosphene-site/issues).
 
-Phosphene analyses sound only on your Mac and never saves or sends it. Read
-the full [privacy policy]({{ "/privacy/" | relative_url }}) or, offline, in
-Help → Privacy Policy…
+Include your Mac model, macOS version, Phosphene version and what happened.
+You can find the version under **Phosphene → About Phosphene**. Reports
+are public, so leave out personal details and recordings.
 
-[Visit the Phosphene home page]({{ "/" | relative_url }})
+<h2 id="privacy" tabindex="-1">Privacy</h2>
+
+Phosphene analyses audio on your Mac. It never saves or sends the audio.
+Read the [privacy policy]({{ "/privacy/" | relative_url }}) or choose
+**Help → Privacy Policy…** in the app.
+
+<nav aria-label="Page navigation">
+  <a href="#phosphene-help">Back to the top</a>
+  <a href="{{ "/" | relative_url }}">Phosphene home</a>
+</nav>
 
 ---
 
