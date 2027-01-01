@@ -1,5 +1,6 @@
 ---
 title: Phosphene Privacy Policy
+description: "How Phosphene processes audio on your Mac and uses pictures you choose for Shows."
 permalink: /privacy/
 ---
 
@@ -9,8 +10,8 @@ permalink: /privacy/
 
 Effective date: 11 December 2026
 
-Phosphene is a free macOS audio visualizer developed by Jan Vajda. It processes
-audio on your Mac to produce visuals. Phosphene does not send your audio,
+Phosphene is a free music visualiser for Mac developed by Jan Vajda. It processes
+audio on your Mac to draw visuals in time with the music. Phosphene does not send your audio,
 screenshots, listening activity, or settings to the developer
 or to a third party. It has no advertising, analytics, tracking, accounts, or
 in-app purchases.
@@ -25,12 +26,14 @@ Audio samples are held briefly in memory for analysis and visualization. They
 are not saved as audio recordings. Phosphene does not record your microphone
 or your screen.
 
-With All Sound, Phosphene hears everything your Mac plays, which can include
-the voices of people in a call or a video. To avoid this, Phosphene stops
-listening while any app uses a microphone, as during a call, and starts again
-after; you can turn this off in Settings. A call you only listen to, without a
-microphone, cannot be told apart: choose your music app in the Audio menu, or
-pause listening.
+All Sound includes everything your Mac plays, including other people’s
+voices during calls. By default, Phosphene uses audio input activity
+reported by macOS to detect calls and pause listening. You can turn off
+Pause during calls in Settings.
+
+Detection can take a moment and may miss calls that don’t use a microphone.
+To keep call audio out, choose Audio → Pause Listening before joining or
+select a separate music app. Selecting a browser includes all its tabs.
 
 Analyse Music (Audio → Analyse Music) names the instruments and voices it
 hears using Apple's built-in Sound Analysis, entirely on your Mac and only while
@@ -47,12 +50,15 @@ The sandboxed app stores these files in its own container's Application Support
 folder. Development builds may use the project folder or an explicitly selected
 development location.
 
-Shows: their names and settings, and where each chosen picture is on your
-Mac, are kept in the same folder. Your pictures are never copied, changed,
-moved or deleted: Phosphene only remembers where they are, in the way macOS
-gives an app to open again a file you chose earlier, and only reads them.
-It can read only the pictures you choose, and never uploads anything.
-Deleting a show deletes only its settings.
+When you choose a folder in Generate Show, Phosphene lists the JPEG and
+PNG images in that folder so you can select the ones you want. It does
+not search inside subfolders.
+
+For each Show, Phosphene saves the name and scene settings in its Application
+Support folder. It also saves the location of each picture and a macOS
+bookmark so it can open that picture again. Phosphene reads your pictures
+without copying, changing, moving, deleting or uploading them. Deleting
+a Show removes its settings and saved references to the pictures.
 
 Use Settings → Open Settings Folder to find these files.
 You can delete them in Finder; quitting the app before deleting settings prevents

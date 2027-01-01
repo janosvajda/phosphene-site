@@ -1,16 +1,19 @@
-# Phosphene
+# Phosphene 1.6.0
 
-The website for Phosphene, a free music visualiser for the Mac: the home page,
-[help](support.md) and the [privacy policy](privacy.md). It's published with
-GitHub Pages at <https://janosvajda.github.io/phosphene-site/>.
+This repository contains the [home page](index.md), [Help](support.md) and
+[privacy policy](privacy.md) for Phosphene. GitHub Pages serves the site at
+<https://janosvajda.github.io/phosphene-site/>.
 
-Phosphene draws along with whatever your Mac is playing. It has 67 visuals,
-listens only on your Mac, and has no account, ads or tracking. It can hear all
-sound, or just one app: Apple Music, Spotify, TIDAL, Deezer, Amazon Music, VLC,
-Safari, Chrome or Firefox.
+Phosphene is a free music visualiser for Macs with Apple silicon and macOS
+14.2 or later. Listen to all sound or a supported player or browser. Pick
+from 89 visuals or generate a Show from your own pictures. Each Show can
+have up to 50 scenes, with a choice of 37 visuals and live controls.
+Audio analysis stays on your Mac. There are no accounts, ads or tracking.
 
-The app opens <https://janosvajda.github.io/phosphene-site/support> and
-<https://janosvajda.github.io/phosphene-site/privacy>, so the pages' permalinks
-(`/support/` and `/privacy/`) must stay as they are.
+[Get Phosphene on the Mac App Store](https://apps.apple.com/app/id6825656686)
+
+The app links directly to <https://janosvajda.github.io/phosphene-site/support>
+and <https://janosvajda.github.io/phosphene-site/privacy>. Keep the
+`/support/` and `/privacy/` permalinks when updating these pages.
 
 © 2026 Jan Vajda. All rights reserved.

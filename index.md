@@ -1,12 +1,13 @@
 ---
 title: Phosphene
+description: "A free music visualiser for Apple silicon Macs. Explore 89 visuals or make a Show with your own pictures and up to 50 scenes."
 ---
 
 <div class="hero">
   <img class="icon" src="{{ "/assets/phosphene-256.png" | relative_url }}" alt="Phosphene app icon" width="112" height="112">
   <h1>Phosphene</h1>
-  <p class="tagline">Visuals for the music you play on your Mac</p>
-  <p class="facts">Free. For Macs with Apple silicon and macOS 14.2 or newer.</p>
+  <p class="tagline">See the music playing on your Mac</p>
+  <p class="facts">Version 1.6.0 · <time datetime="2027-01-02">2 January 2027</time> · Free for Macs with Apple silicon and macOS 14.2 or later</p>
   <div class="buttons">
     <a class="button primary" href="https://apps.apple.com/app/id6825656686">Get it on the Mac App Store</a>
     <a class="button" href="{{ "/support/" | relative_url }}">Help</a>
@@ -15,90 +16,94 @@ title: Phosphene
   <img class="shot hero-shot" src="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}" alt="Cyber Folk Art: owls, foxes, eyes, suns and moons on a woven tapestry, with ribbons across it" width="960" height="540">
 </div>
 
-Phosphene is a music visualiser for the Mac. It listens to whatever is playing
-on your Mac, in any app, and draws moving pictures that follow the music in
-real time: the bass, the drums, the voice, and every shift between quiet and
-loud.
+Play a song and watch the bass lift a stack of glowing hoops. Follow the
+singer’s pitch across a sky of stars, or watch a robin play a record in a
+book of ink drawings. Phosphene draws as you listen, following the notes
+and drum hits in real time.
 
-What you get:
+Choose from **89 original visuals**. Let your favourites take turns on the
+beat or pin one for the whole album. Phosphene is free, with no accounts,
+advertising or tracking. Your music stays on your Mac.
 
-- **67 visuals.** Every one is original artwork made for Phosphene. Some are
-  generated from mathematics, some are hand-drawn cartoons and painted
-  tapestries, ten are classic equalizers, and one composes new pictures
-  continuously as it plays.
-- **Your choice of visuals.** Tick the ones you like and Phosphene moves
-  between them on the beat, or pin a single visual so it stays on screen.
-- **Shows, for presentations and live performances.** A show is a sequence of
-  up to five scenes that you prepare in advance. Each scene is a picture of
-  your own, such as a photo or a logo, with a visual playing over it. Image
-  effects such as Prism, Ink Reveal or Folding Panels can set the picture
-  itself in motion. During the event you move from scene to scene with the arrow keys, the number keys
-  or a presentation clicker, or each scene can move on by itself after a set
-  time. Keyboard shortcuts let you change scenes while you work in another
-  app, such as your slides or music software.
-- **More windows.** Open up to four more windows, each showing its own visual
-  or following the main one.
-- **Analyse Music.** A view that shows what Phosphene hears in a song: the
-  instruments, the spectrum, the tempo and the loudness.
-- **Any app, or just one.** Phosphene follows everything your Mac plays, or a
-  single app if you prefer, such as Apple Music or Spotify.
-
-Phosphene runs on its own graphics engine and its own music analysis engine,
-built specifically for it and for the Mac's graphics hardware, so the visuals
-stay smooth and follow the music closely.
-
-Phosphene is free. It needs no account and has no ads or tracking, and your
-music never leaves your Mac.
-
-## What's new in 1.5
+## What’s new in 1.6.0
 
 <div class="cards">
   <div class="card">
-    <h3>Thirteen new visuals</h3>
-    <p>A white star between mirrored folds, dark water between two chrome mountains under an aurora, a mesh of glowing strings, and ten classic equalizers, from LED columns and needle gauges to a ribbon of silk.</p>
+    <a href="{{ "/assets/screenshots/new-visuals-1-6.png" | relative_url }}">
+      <img class="shot" src="{{ "/assets/screenshots/new-visuals-1-6.jpg" | relative_url }}" alt="Nine new visuals in a grid, including two ink drawings, a fractal and a butterfly equalizer" loading="lazy" width="960" height="600">
+    </a>
+    <h3>22 new visuals</h3>
+    <p>Watch ink drawings of British wildlife come to life, paintings ripple with the music and a watercolour butterfly spread its wings. There are now 89 visuals to choose from.</p>
   </div>
   <div class="card">
-    <h3>Image Effects for Shows</h3>
-    <p>Add up to ten effects to a scene's picture: Teleport, Prism, Fluid Paint Reality, LED, Folding Panels or Ink Reveal. Your original pictures stay untouched.</p>
+    <a href="{{ "/assets/screenshots/show-editor.png" | relative_url }}">
+      <img class="shot" src="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}" alt="The Show editor with five scenes, a red sailboat on a mountain lake and controls for image effects" loading="lazy" width="960" height="600">
+    </a>
+    <h3>Shows with up to 50 scenes</h3>
+    <p>Click Generate Show and choose your pictures. Phosphene makes a scene for each one, with a visual and two image effects. Drag the scenes into any order you like.</p>
+  </div>
+  <div class="card">
+    <a href="{{ "/assets/screenshots/waveform-silk.png" | relative_url }}">
+      <img class="shot" src="{{ "/assets/screenshots/waveform-silk.jpg" | relative_url }}" alt="Waveform-Silk forms a ring of glowing pink ribbons against a black background" loading="lazy" width="960" height="600">
+    </a>
+    <h3>Waveform-Silk</h3>
+    <p>Eight ribbons twist and cross, each following a different part of the music. Play the same song with Rope, Lantern or Moons to see how the rings move in each one.</p>
   </div>
 </div>
+
+## Make a Show with your pictures
+
+Start with a photo, a drawing or a logo. Choose one of **37 visuals** to
+play over it. Adjust the colours and other details while the music plays,
+then save that look with the scene. Try Ink Reveal or Folding Panels to
+set the picture itself in motion. Your originals stay untouched.
+
+For a live performance, change scenes with a clicker or use keyboard
+shortcuts while your slides are in front. For a party, set each scene to
+move on automatically with the beat. The display stays awake during a Show.
+Press **S** to fade to black and again to bring the picture back in time
+with the music.
+
+[Make your first Show]({{ "/support/" | relative_url }}#generate-a-show-from-images)
 
 <div class="feature">
   <img class="shot" src="{{ "/assets/screenshots/visual-list.jpg" | relative_url }}" alt="The visual list open over Moon Tide, with its Visuals and Shows tabs" loading="lazy" width="960" height="600">
   <div>
     <h3>Pick your favourites</h3>
-    <p>Tick the ones you like and Phosphene switches between them on the beat. Click a name to see it straight away.</p>
+    <p>Press ⌘B and click a name to try it. Tick the visuals you want in the rotation. Press P to pin the one on screen. Look for the sliders in the bottom-right corner to adjust it as it plays.</p>
   </div>
 </div>
 
 <div class="feature">
-  <img class="shot" src="{{ "/assets/screenshots/analyse-music.jpg" | relative_url }}" alt="Analyse Music: the instruments heard, the spectrum and the music's details" loading="lazy" width="960" height="600">
+  <img class="shot" src="{{ "/assets/screenshots/analyse-music.jpg" | relative_url }}" alt="Analyse Music showing instruments, the spectrum and tempo" loading="lazy" width="960" height="600">
   <div>
-    <h3>See what you're hearing</h3>
-    <p>Curious what's in a song? Analyse Music tells you: synth, guitar, bass, voice. It also shows the spectrum, the tempo and how loud it is. Nothing is saved or sent anywhere.</p>
+    <h3>Follow a song by ear and eye</h3>
+    <p>Open Analyse Music to see a live spectrum, the tempo and the beat. Watch the names of the instruments and voices Phosphene recognises appear as they come into the mix.</p>
   </div>
 </div>
 
-## Good to know
+## Listen and watch your way
 
 <div class="cards">
   <div class="card">
-    <h3>Your music stays yours</h3>
-    <p>Phosphene only listens on your Mac. It never records anything, and it never uses your microphone or screen.</p>
+    <h3>Choose what plays</h3>
+    <p>Listen to all sound or choose Apple Music, Spotify, TIDAL, Deezer, Amazon Music, VLC, Safari, Chrome or Firefox. Choosing a browser includes all its tabs.</p>
   </div>
   <div class="card">
-    <h3>Works with your apps</h3>
-    <p>It hears everything your Mac plays, or just one app if you like: Apple Music, Spotify, TIDAL, Deezer, Amazon Music, VLC, Safari, Chrome or Firefox.</p>
+    <h3>Use a second display</h3>
+    <p>Mirror your Show on a projector or open up to four extra windows with different visuals following the same music. Try portrait, square and widescreen layouts with Resize.</p>
   </div>
   <div class="card">
-    <h3>Light on your Mac</h3>
-    <p>Most of the drawing happens on the graphics chip. On an older Mac or on battery, you can lower the quality in Settings.</p>
-  </div>
-  <div class="card">
-    <h3>Calmer if you need it</h3>
-    <p>Turn on Gentler effects for softer flashes and calmer motion. It also pauses by itself when you're on a call.</p>
+    <h3>Set the pace</h3>
+    <p>Choose how long each visual stays on screen. Adjust the quality and frame rate in Settings. Turn on Gentler effects to soften flashes and motion. Some flashes may remain.</p>
   </div>
 </div>
+
+macOS asks for **System Audio Recording** permission so Phosphene can
+hear the sound your Mac plays. Audio stays in memory on your Mac. Phosphene
+never saves or uploads it, and never records your screen or microphone.
+You can pause listening in the Audio menu. Some protected media may be
+unavailable.
 
 ## A few of the visuals
 
@@ -126,7 +131,55 @@ music never leaves your Mac.
 
 ## Version history
 
-### 1.5 (19 December 2026)
+### 1.6.0 (2 January 2027)
+
+**22 new visuals bring the total to 89**
+
+- **Pen Paper Ink Concept 1 to 4** take you through pages of ink drawings,
+  from abstract comic panels and British wildlife to a night concert.
+- In **Dancing Colours A, B, DAX and Blink**, paintings drift, bend and
+  ripple with the music.
+- Zoom into three fractals in **F: Morton's smile is a cube**,
+  **F: Monochrome Just There** and **F: Monochrome - Ekecs**.
+- Explore three new **Galaxy** visuals. Try **Useless, Yet Necessary**,
+  **A Macaca at Every Galaxy’s Centre?** or **Cosmic Spectrogram**.
+- **Waveform-Silk**, **Waveform-Rope**, **Waveform-Lantern** and
+  **Waveform-Moons** turn sound waves into moving rings.
+- **EQ-11 Before It Disappeared** and **EQ 12 - Electronic Butterfly**
+  are two new watercolour equalizers.
+- The collection also includes **Neon Monkeys Listen to the Neon Orchestra**
+  and **D - Happy warps are happy warps**.
+
+**Make a Show from your pictures**
+
+- **Generate Show** makes a scene for each picture you choose and adds
+  a visual and two image effects to each one.
+- A Show can have up to 50 scenes. Name them, duplicate them and drag
+  them into order.
+- Set how long each scene lasts and how it starts. Choose a quick cut,
+  a short fade or a slow fade.
+- Press **1** to **9** to jump straight to one of the first nine scenes.
+  The screen stays on while your Show plays.
+
+**More ways to adjust what you see**
+
+- Change the colours, size and movement of many visuals while the music
+  plays. In a Show, each scene remembers its own settings.
+- Use **Resize** to switch to a square, portrait or widescreen window.
+  Press **⌘0** to restore its previous size and position.
+- **Waveform Rings** has a new design and a new name, **Waveform-Light**.
+  Existing Shows use the new design automatically. All five Waveform
+  visuals respond more quickly to short notes, drum rolls and changes
+  in the singer’s pitch.
+
+**Fixes and small improvements**
+
+- If a Show couldn’t be read, Phosphene tries again the next time you
+  open the Shows tab.
+- If an extra window ran out of memory, closing and reopening it gives
+  the visual another chance to load.
+
+### 1.5 (20 December 2026)
 
 - Thirteen new visuals: Another Corner, Liquid Horizon of Planet Null,
   Monument and ten classic equalizers, EQ-1 to EQ-10. That makes 67.
@@ -217,12 +270,13 @@ The first version, on the Mac App Store.
   </div>
   <div class="card">
     <h3><a href="{{ "/privacy/" | relative_url }}">Privacy</a></h3>
-    <p>The short version: your music stays on your Mac.</p>
+    <p>See how Phosphene handles sound and the pictures you choose.</p>
   </div>
   <div class="card">
     <h3><a href="https://github.com/janosvajda/phosphene-site/issues">Tell me about a problem</a></h3>
-    <p>Found a bug or have a question? Write it on GitHub. It's public, so please don't share anything private.</p>
+    <p>Report a problem on GitHub. Your report will be public, so please leave out personal details.</p>
   </div>
 </div>
 
-<p class="site-footer">© 2026 Jan Vajda · You can see my paintings, drawings, and other artwork at <a href="https://janosvajda.com" target="_blank" rel="noopener">janosvajda.com</a></p>
+<p class="site-footer">Phosphene and all built-in visuals and artwork © 2026 Jan Vajda.<br>
+You can see my paintings, drawings, and other artwork at <a href="https://janosvajda.com" target="_blank" rel="noopener">janosvajda.com</a></p>
