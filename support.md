@@ -91,264 +91,81 @@ list and Space ticks a box.
 
 ## Shows
 
-A show is a set of up to 50 scenes, played one after another while you
-present or perform. Each scene plays a visual over a picture of your own.
-Choose from 37 visuals, including all twelve numbered equalizers, all five
-Waveform designs, four Dancing Colours paintings, two fractals, three Galaxy
-visuals and all four Pen Paper Ink designs. Each scene remembers its own
-visual controls when you save the show.
+A Show is a sequence of scenes you prepare for a DJ set, gig or party.
+Each scene pairs your own photo, logo or artwork with a visual that
+reacts in real time to the music playing on your Mac.
 
-Waveform Rings is now called Waveform-Light. Existing shows use the new
-drawing automatically. Try Waveform-Lantern for stacked hoops or
-Waveform-Moons for brush strokes. Waveform-Silk draws translucent ribbons
-and Waveform-Rope winds the waves around a single ring.
-
-EQ-1 — Signal uses green, amber and red LEDs. EQ-2 — Sapphire
-mirrors blue glass columns. EQ-3 — Tungsten lights rows of amber lamps.
-EQ-4 — Quicksilver pairs silver needles with red peaks. EQ-5 — Ultraviolet
-forms a violet and coral arc.
-EQ-6 — Silk draws a low ribbon that lifts and twists as the sound changes
-from bass on the left to treble on the right. EQ-7 — Studio uses three
-needle meters. EQ-8 — Orbitals uses a grid of discs. EQ-9 — Terrain
-draws the latest sound at the front of a moving landscape. EQ-10 — Frame
-keeps the centre of your picture clear. EQ-11 Before It Disappeared
-stacks watercolour tiles. EQ 12 - Electronic Butterfly draws two wings
-with horizontal bars. All twelve use the same 64 frequency bands and
-leave the gaps between marks transparent.
-
-Each Studio needle shows the strongest band in its register on a scale
-from −55 to 0 dBFS. The numbers start at −50 and each small tick represents
-1 dB. A full-scale sine wave on both channels is the 0 dBFS reference.
-Negative values show how far the band sits below that reference. The red
-triangles hold recent peaks. Use a dedicated true-peak meter to check for
-clipping.
-
-Shows stay separate from the visual rotation and play only when you start one.
-
-A show always plays in the main window, one show at a time. You can't
-choose a show for one of the more windows, and two shows never play at
-once. That's on purpose: a show is led by one presenter with one set of
-keys, so every key press, clicker press or shortcut moves the one show
-everyone sees, never a different one by mistake. To put the show on
-another screen as well, open a window with Same as Main Window: it shows
-exactly what the main window shows, and moves with it.
-
-1. Open the visual list, click the Shows tab, and click New Show…
-   (or choose Visuals → New Show…). The window has a tab for the
-   Overview, one for each scene, and + to add a scene.
-2. In a scene's tab, click Choose Image… and pick a JPEG or PNG picture of
-   up to 10 MB and 50 megapixels.
-3. Choose how it sits on the screen when its shape differs from the screen:
-   - Fill covers the whole screen; the parts that do not fit are cut off
-     evenly.
-   - Fit shows the whole picture, with black bars around it. A new show
-     starts with this.
-   - Stretch covers the whole screen, squeezed to its shape.
-   The preview in the window shows exactly how it will look, and a line under
-   it says what happens to the picture.
-4. Choose the visual, and how far the picture is dimmed: a dimmer picture
-   lets soft music show. The main window plays the scene in view while you
-   choose.
-   Click the sliders beside Visual to adjust the scene in Preview.
-   Reset restores that visual's defaults.
-   In Tiny Equalizer, change the rod height and adjust the ribbons and
-   aurora separately. The five Waveform visuals and Spectrum Mandala let you
-   choose colours, size and line thickness. You can also set the number of
-   circles in Waveform-Light or petals in Spectrum Mandala.
-   In The Conclusionless Approach, choose the neon colours and adjust
-   Glow, Smoke and Floor. Set Floor to 0% to hide the reflection.
-   In From orange to volta, Size scales the ring and side waves together.
-   Waves sets their height. At 0% the waves are hidden. Colours and Glow
-   change the lighting.
-   In Audio Sphere, Colours and Size apply to the whole globe. Points
-   and Wireframe adjust brightness separately. Set Wireframe to 0%
-   to hide the lines.
-   All twelve EQs let you choose Colours. Automatic restores the
-   original colours. EQ-1 through EQ-5 and Frame offer Height, Bar
-   Width and Peaks. Set Peaks to 0% to hide the markers. The meters
-   keep tracking them. Studio and Orbitals also offer Peaks.
-   In Silk, adjust the height, thread width and sheen. In Studio,
-   change the dial size and needle width. In Orbitals, change how far
-   the discs rise and how large they grow. In Terrain, adjust the
-   height, grid brightness and thickness of the front edge.
-   In EQ-11, adjust the height, tile width and corners. In EQ 12,
-   adjust how far the bars extend, their thickness and their corners.
-   In Dancing Colours, Travel adjusts how fast the scene moves with the
-   music. In A and B, use Bend to change the curves. In DAX and Blink,
-   set Patterns to 0% to hide the ink patterns. A, B and DAX let you
-   soften the paper grain. In Blink, set EQ Height to 0% to hide the bars.
-   In both fractals, Relief changes the surface detail and Vignette
-   shades the edges. Monochrome Just There also has a Sheen slider.
-   In Morton's smile is a cube, Colour Motion controls how much colour
-   moves along the edges.
-   In Neon Monkeys Listen to the Neon Orchestra, adjust the bar height,
-   waves and reflection independently.
-   In Galaxy — Useless, Yet Necessary, balance EQ Height, Core and Dust.
-   The Macaca galaxy has separate controls for its orbits, core and
-   background. Cosmic Spectrogram lets you balance traces, trails and stars.
-   Happy Warps offers colours, travel speed and glow.
-   In any Pen Paper Ink visual, choose an accent colour and adjust
-   the detail, pace and ink weight. The scene timer waits while the
-   controls are open.
-   Click Back to editor and save the show to keep your choices.
-5. Click + to add a scene. It keeps the current visual, dimming and
-   placement. Choose a new picture and add any effects you want. Each
-   new scene starts with the visual's default controls, no effects and
-   Repeat All off. Click Delete Scene
-   to remove the scene in view.
-   Drag a scene in the list to move it. The menu beside Scenes has
-   Duplicate Scene, Move Earlier and Move Later for the scene in view.
-   With more than five scenes, scroll the list to see the others.
-   Under the preview, each scene can also have:
-   - Scene name: shown in the list and in the window's title while the
-     scene plays.
-   - Next scene after: a time of its own, or Manually to wait for you.
-   - Comes on with: a quick cut, a short fade or a slow fade.
-   Same as Show follows the settings for the whole show.
-6. In the Overview tab, give the show a name, and choose:
-   - After the last scene: stay on it, or go back to Scene 1.
-   - Change between scenes: a quick cut, a short fade (half a second) or a
-     slow fade (one and a half seconds).
-   - Next scene after: only when you move on (the default), or also by itself
-     after a time: one from the menu (10 seconds to 10 minutes), or a
-     custom time. For a custom time, type minutes and seconds (for example
-     2:34) or use the arrows beside it, a second at a time; it can be from
-     0:10 to 10:00. It applies to every scene of this show that has no
-     time of its own.
-7. Click Save (or press Return). Save waits until every scene has a
-   picture; the line at the bottom of the window says which still need one.
-   Cancel (or Esc) and the window's close button keep the show as it was;
-   if you changed something, Phosphene asks first whether to save.
-
-During playback, move the pointer to the bottom-right corner and click
-the sliders, or choose Visuals → Adjust Visual (⌘J), to make a temporary
-change. The saved show stays as it was.
-Outside Shows, Phosphene remembers your choices until you quit.
+Put the Show on a projector or TV. Switch scenes as you mix or let
+them play on a loop.
 
 ## Generate a show from images
 
-Click Generate Show… in the Shows tab (or choose Visuals → Generate Show…)
-to make a show from your images:
+<div class="feature">
+  <a href="{{ "/assets/screenshots/show-pictures.jpg" | relative_url }}">
+    <img class="shot" src="{{ "/assets/screenshots/show-pictures.jpg" | relative_url }}" alt="Five pictures selected in the Generate Show window" width="660" height="510" loading="lazy">
+  </a>
+  <div>
+    <h3>1. Choose your pictures</h3>
+    <p>Choose <strong>Visuals → Generate Show…</strong>. Select up to 50 JPEG or PNG pictures and click <strong>Continue</strong>.</p>
+    <p>If you choose a folder, select the pictures you want from the list and click <strong>Generate Show</strong>.</p>
+  </div>
+</div>
 
-1. Select up to 50 JPEG or PNG images. Hold ⌘ to select several, ⇧ for a
-   range, or press ⌘A for all. Then click Continue.
-2. The show opens in the editor with a scene for each image, in the order
-   of their file names. Each scene has a visual and two image effects chosen
-   at random, and the show has a name such as show-04217. Everything else
-   has its usual setting.
-3. Change what you like, then click Save. Cancel asks whether to save the
-   show; choose Don't Save and nothing is kept. Your images are never
-   changed.
+<div class="feature">
+  <a href="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}">
+    <img class="shot" src="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}" alt="Five scenes in the Show editor with the red sailboat selected" width="1024" height="640" loading="lazy">
+  </a>
+  <div>
+    <h3>2. Arrange the scenes</h3>
+    <p>Phosphene makes one scene per picture in filename order. It picks a visual and two image effects at random for each scene.</p>
+    <p>Drag scenes to reorder them. Select a scene to change its visual or effects.</p>
+  </div>
+</div>
 
-To choose from a folder, select the folder on its own. Phosphene lists the images in it,
-up to the first 1,000, so you can select the ones you want and click
-Generate Show. If there are no more than 50 it can use, they are all
-selected for you. Folders inside it are not searched.
+<div class="feature">
+  <a href="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}">
+    <img class="shot" src="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}" alt="Pink waves over the sailboat as the scene plays" width="640" height="360" loading="lazy">
+  </a>
+  <div>
+    <h3>3. Try it with music</h3>
+    <p>Play a song on your Mac and click <strong>Preview in Main Window</strong>. When you’re ready, click <strong>Back to editor</strong>, name your Show and click <strong>Save</strong>.</p>
+  </div>
+</div>
 
-The same list opens if you selected more than 50 images, or one that cannot
-be used. An image over 10 MB or 50 megapixels, or one that cannot be read,
-is greyed out. If an image is on a disk that does not answer, it is
-deselected after a while. Select it again to try once more, or go on with
-the others.
-
-## Image effects in a show
-
-Image effects move the scene's picture itself, under the visual. A scene
-can have up to 10 of them. Your picture file is never changed: the effects
-are only drawn on the screen.
-
-1. In a scene's tab, switch from Picture & Visual to Image Effects.
-2. Click Add Effect… and choose one:
-   - Teleport breaks the picture into clusters that leave towards one edge
-     and come back.
-   - Prism splits the picture's colours apart along a line, in facets.
-   - Fluid Paint Reality lets the picture flow like wet paint.
-   - LED redraws the picture in rows of lit dots.
-   - Folding Panels folds the picture into panels.
-   - Ink Reveal brings the picture out through ink: Marbling, Watercolour
-     or Splatter.
-3. Click an effect in the Effect Stack to change its settings under Effect
-   Settings. Move Up and Move Down change the order, and Remove takes the
-   effect out. The effects play one after another, from the top.
-4. Under Playback, Repeat All is None to play the stack once, or After and
-   a number of seconds to play it again after that long, with the plain
-   picture in between. Effects run until the scene changes.
-5. Click Preview in Main Window to see the draft play in the main window,
-   and Back to editor to return.
+To start from scratch, choose **Visuals → New Show…**. Click **Choose Image…**,
+pick a visual and use **+** to add more scenes.
 
 ## Playing a show
 
-Click the show's name in the Shows tab, or the Play button below it (or
-right-click the name and choose Play). The list closes at once, so
-whoever is watching sees the show and not the list. It starts from
-Scene 1. Nothing is written over a show's picture; the window's title
-says its name and the scene ("Friday Gig · Scene 2 of 5"). Then:
+Press **⌘B**, open **Shows** and click your Show’s name.
 
-- Right Arrow, Space or Page Down: next scene
-- Left Arrow or Page Up: previous scene
-- 1 to 9: go to that scene
-- S: Stop. Phosphene's picture fades out; press S again to bring the
-  show back
-- To leave the show, choose a visual in the visual list. Esc never ends
-  a show
+- Press **→** or **←** to change scenes, or use a presentation clicker.
+- Press **S** to fade to black and again to bring the picture back.
+- To end the Show, choose a visual in the **Visuals** tab.
 
-From another app, too: while a show plays, hold Control, Option and Command
-(⌃⌥⌘) and press Right Arrow or Left Arrow for the next or previous scene,
-1 to 9 to go to a scene, or S for Stop. They work even while you
-are in other software, such as your slides or music app, so you never have
-to switch back to Phosphene. They need no permission: they are macOS's own
-system-wide shortcuts, Phosphene sees no other key presses, and they are
-let go when the show ends. If another app already uses one of them, that
-one stays with the other app.
+To loop the Show, choose a time under **Next scene after** and select
+**Back to Scene 1** under **After last scene**. The timer pauses during
+silence. Choose **Manually** to change scenes yourself.
 
-The screen stays on while a show plays: your Mac does not dim the display,
-start the screen saver or go to sleep by itself until the show ends.
+## Use a projector or TV
 
-With Next scene after set to a time, for the show or for the scene that plays,
-the scene also moves on by itself once it has had that much music, on a
-beat. The time waits during silence and
-while stopped, and starts again for each scene, whichever way it came on. On
-the last scene, the show stays or goes back to Scene 1, as After the last
-scene says. The keys always work too.
+Connect it as a second display. Choose **Window → New Window → Same as Main Window**,
+drag the new window onto that display and press **F** for full screen.
 
-A presentation clicker works too: it sends Page Down and Page Up (or the
-arrows). Next Visual, Previous Visual and a swipe on the trackpad also step
-through the scenes while a show plays. Choosing a visual in the list also
-ends the show. The show goes on through quiet moments: when the music
-comes back, so does the scene. A scene always comes on with its picture: if
-the picture is still being read (a jump to a far scene, for example), the
-scene on screen stays the moment it takes.
+While using your DJ software, hold **⌃⌥⌘** and press **→** or **←**
+to change scenes without switching apps.
+
+## Image effects in a show
+
+The visual follows the music. Image effects move the picture behind it.
+Click **Add Effect…** to try one. Effects play from top to bottom.
+Use **Repeat All** to play them again.
 
 ## Changing or deleting a show
 
-Click the pencil (Edit…) or the trash can (Delete…) below its name in
-the Shows tab. Afterwards the list is open on Shows again. The same two are in the menu when you right-click its
-name, or the picture while it plays.
-
-- You can have up to 10 shows. To make another, delete one first.
-- If a show was removed outside Phosphene while Phosphene is open,
-  Phosphene says so when you choose it and brings the list up to date.
-- Your pictures are never changed, moved, copied or deleted. A show only
-  remembers where each picture is and reads it from there. Deleting a show
-  deletes only the show's settings; your pictures stay where they are.
-- A show finds its picture again after you rename it or move it to another
-  folder on the same disk. If you delete the picture, or the disk it is on
-  is not connected, its scene has no picture until it is back.
-- A picture that looks like a JPEG or PNG but is damaged is refused when
-  you choose it. If a show's picture cannot be found (it was deleted, or
-  is in the Bin), that scene keeps its number and plays its visual alone;
-  Edit… says on that scene which picture is missing. When you start
-  such a show, Phosphene first tells you which scenes have no picture,
-  and the show starts when you click OK. A picture put back from the Bin
-  is found again. A show
-  whose pictures are all missing stays in Shows the same way. A picture
-  that cannot be loaded (for example, too large for the memory left) is
-  tried again a few times; if it still cannot be loaded, its scene plays
-  its visual alone and the window's title says "picture could not be loaded".
-- If a show cannot be saved (for example, the disk is full), Phosphene says
-  why and opens the window again with your changes, so nothing is lost.
-  Quitting while a show is being saved waits until it is saved; if it
-  cannot be saved, Phosphene stays open and opens the window again.
+Click the pencil under a Show’s name to edit it or the bin to delete it.
+Phosphene saves the location of your pictures, so keep them available
+when you play the Show. Deleting a Show leaves your pictures untouched.
 
 ## Pinning a visual
 
@@ -377,21 +194,26 @@ same menu says Unpin.
 ## Preview a phone or video size
 
 Click Resize beside Visuals in the title bar or choose Window → Resize.
-Choose iPhone or Android, then a size. Portrait and Landscape work before
-or after you choose a phone. For video, choose Vertical Video (9:16),
-Square (1:1) or Landscape Video (16:9).
+Choose Portrait (9:16), Square (1:1) or Landscape (16:9) to change the
+window straight away. A tick shows the current shape. If you drag the
+window to a different shape, none of the three is ticked.
 
-Phone sizes describe the picture area in screen points. Android sizes
-are examples and can vary with the phone's display settings.
+For a phone, choose iPhone or Android and select a model. Portrait and
+Landscape now show that phone’s dimensions and turn the preview without
+changing the model. The sizes are in screen points. Android sizes are
+examples and can vary with the phone’s display settings.
 
 For a specific pixel size, choose Resize → Video Sizes. Each entry shows
 the width followed by the height. The available sizes are 720 × 1280,
 1080 × 1920, 1000 × 1500, 1080 × 1350, 1080 × 1080 and 1920 × 1080 px.
 
-Phosphene fits the picture area to your screen while keeping the chosen
-shape. The title bar is outside that area.
+Video Sizes ticks the selected resolution. Choosing a shape switches
+from that resolution to the new shape. Phosphene fits the picture to
+the available screen space, even if you move it to a smaller display.
+The title bar is outside the picture.
 
-- Adaptive starts each preview session. Phosphene draws into the chosen
+- Adaptive starts each preview session. Your framing choice stays in
+  effect as you switch sizes. In Adaptive, Phosphene draws into the chosen
   shape and adjusts the layout. For example, Studio stacks its three dials
   on a phone in portrait orientation.
 - Fit shows the original 16:9 picture with margins. Crop to Fill enlarges the

@@ -29,21 +29,21 @@ advertising or tracking. Your music stays on your Mac.
 
 <div class="cards">
   <div class="card">
-    <a href="{{ "/assets/screenshots/new-visuals-1-6.png" | relative_url }}">
+    <a href="{{ "/assets/screenshots/new-visuals-1-6.jpg" | relative_url }}">
       <img class="shot" src="{{ "/assets/screenshots/new-visuals-1-6.jpg" | relative_url }}" alt="Nine new visuals in a grid, including two ink drawings, a fractal and a butterfly equalizer" loading="lazy" width="960" height="600">
     </a>
     <h3>22 new visuals</h3>
     <p>Watch ink drawings of British wildlife come to life, paintings ripple with the music and a watercolour butterfly spread its wings. There are now 89 visuals to choose from.</p>
   </div>
   <div class="card">
-    <a href="{{ "/assets/screenshots/show-editor.png" | relative_url }}">
-      <img class="shot" src="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}" alt="The Show editor with five scenes, a red sailboat on a mountain lake and controls for image effects" loading="lazy" width="960" height="600">
+    <a href="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}">
+      <img class="shot" src="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}" alt="The Show editor with five scenes, a red sailboat on a mountain lake and controls for image effects" loading="lazy" width="1024" height="640">
     </a>
     <h3>Shows with up to 50 scenes</h3>
     <p>Click Generate Show and choose your pictures. Phosphene makes a scene for each one, with a visual and two image effects. Drag the scenes into any order you like.</p>
   </div>
   <div class="card">
-    <a href="{{ "/assets/screenshots/waveform-silk.png" | relative_url }}">
+    <a href="{{ "/assets/screenshots/waveform-silk.jpg" | relative_url }}">
       <img class="shot" src="{{ "/assets/screenshots/waveform-silk.jpg" | relative_url }}" alt="Waveform-Silk forms a ring of glowing pink ribbons against a black background" loading="lazy" width="960" height="600">
     </a>
     <h3>Waveform-Silk</h3>
@@ -51,20 +51,18 @@ advertising or tracking. Your music stays on your Mac.
   </div>
 </div>
 
-## Make a Show with your pictures
+## Live visuals for DJ sets, gigs and parties
 
-Start with a photo, a drawing or a logo. Choose one of **37 visuals** to
-play over it. Adjust the colours and other details while the music plays,
-then save that look with the scene. Try Ink Reveal or Folding Panels to
-set the picture itself in motion. Your originals stay untouched.
-
-For a live performance, change scenes with a clicker or use keyboard
-shortcuts while your slides are in front. For a party, set each scene to
-move on automatically with the beat. The display stays awake during a Show.
-Press **S** to fade to black and again to bring the picture back in time
-with the music.
-
-[Make your first Show]({{ "/support/" | relative_url }}#generate-a-show-from-images)
+<div class="feature">
+  <a href="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}">
+    <img class="shot" src="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}" alt="A Show in progress with glowing pink waves over a sailboat at sunset" width="640" height="360" loading="lazy">
+  </a>
+  <div>
+    <p>Project your logo behind the decks, then switch to the next track’s cover art as you mix it in. Phosphene draws the visuals over your pictures in real time, following the music on your Mac.</p>
+    <p>Prepare your scenes in advance and save them as a Show. Change scenes with a shortcut or let the Show run on a loop.</p>
+    <a href="{{ "/support/" | relative_url }}#shows">Make your first Show</a>
+  </div>
+</div>
 
 <div class="feature">
   <img class="shot" src="{{ "/assets/screenshots/visual-list.jpg" | relative_url }}" alt="The visual list open over Moon Tide, with its Visuals and Shows tabs" loading="lazy" width="960" height="600">
