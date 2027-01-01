@@ -229,6 +229,37 @@ body {
   vertical-align: middle;
 }
 
+.help-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+.markdown-body .guide-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.guide-cards .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.guide-cards .guide-link {
+  align-self: flex-start;
+  margin: auto 0 0;
+  padding-top: 0.75rem;
+}
+
+.markdown-body .guide-link:focus-visible,
+.markdown-body .button:focus-visible {
+  outline: 3px solid #ffdf85;
+  outline-offset: 4px;
+}
+
 // Privacy and footer
 
 .back {

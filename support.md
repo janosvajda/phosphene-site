@@ -77,7 +77,7 @@ By default, most visuals play for 20–40 seconds, Generative for 25–50
 seconds and the four Pen Paper Ink visuals for 30–60 seconds. Phosphene
 may wait a little longer for the next beat.
 
-### Pinning a visual
+<h3 id="pinning-a-visual" tabindex="-1">Pinning a visual</h3>
 
 To keep one visual on screen, press **P**. Press **P** again to resume
 automatic changes. You can also right-click a name and choose **Play and Pin**.
@@ -86,7 +86,7 @@ If you switch visuals while pinned, the pin moves to the new visual.
 When you reopen Phosphene, your pinned visual starts with the music
 if it’s still ticked. Only individual visuals can be pinned.
 
-### Adjusting a visual
+<h3 id="adjusting-a-visual" tabindex="-1">Adjusting a visual</h3>
 
 Choose **Visuals → Adjust Visual** (**Command + J**) or click the sliders
 in the bottom-right corner when available. The controls depend on the
@@ -102,7 +102,7 @@ Prepare a sequence of pictures and visuals for a DJ set, gig or party.
 Play it on your Mac or [use a projector or TV](#use-a-projector-or-tv).
 You can save up to **10 Shows**, each with a maximum of **50 scenes**.
 
-### Generate a Show from images
+<h3 id="generate-a-show-from-images" tabindex="-1">Generate a Show from images</h3>
 
 <div class="feature">
   <a href="{{ "/assets/screenshots/show-pictures.jpg" | relative_url }}">
@@ -279,7 +279,7 @@ the visuals running, turn off **Pause during calls** in Settings.
 Call detection can miss calls. To keep a conversation out of the visuals,
 choose **Audio → Pause Listening** before joining.
 
-### Analyse Music
+<h3 id="analyse-music" tabindex="-1">Analyse Music</h3>
 
 Choose **Audio → Analyse Music** (**Option + Command + A**) to see what Phosphene hears.
 

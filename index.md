@@ -7,53 +7,65 @@ description: "Phosphene is a free, real-time music visualiser for Apple silicon 
   <img class="icon" src="{{ "/assets/phosphene-256.png" | relative_url }}" alt="Phosphene app icon" width="112" height="112">
   <h1>Phosphene</h1>
   <p class="tagline">Real-time music visualisation for Mac</p>
-  <p class="facts">Version 1.6.0 · <time datetime="2027-01-02">2 January 2027</time> · Free for Macs with Apple silicon and macOS 14.2 or later</p>
+  <p class="facts">Version 1.6.0 · <time datetime="2027-01-02">2 January 2027</time> · Free · Requires a Mac with Apple silicon and macOS 14.2 or later</p>
   <div class="buttons">
-    <a class="button primary" href="https://apps.apple.com/app/id6825656686">Get it on the Mac App Store</a>
-    <a class="button" href="{{ "/support/" | relative_url }}">Help</a>
-    <a class="button" href="{{ "/privacy/" | relative_url }}">Privacy</a>
+    <a class="button primary" href="https://apps.apple.com/app/id6825656686">View on the Mac App Store</a>
+    <a class="button" href="{{ "/support/" | relative_url }}">Help &amp; Support</a>
+    <a class="button" href="{{ "/privacy/" | relative_url }}">Privacy policy</a>
   </div>
   <img class="shot hero-shot" src="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}" alt="Cyber Folk Art: owls, foxes, eyes, suns and moons on a woven tapestry, with ribbons across it" width="960" height="540">
 </div>
 
-Phosphene is a free, real-time music visualisation app for Mac. It analyses
-the music playing in your favourite app or browser and uses mathematical
-formulas to draw every frame. The shapes, colours and movement respond to
-the rhythm, pitch and volume of the music.
+Phosphene is a free, real-time music visualisation app for Mac. As you
+listen in your usual music app or browser, Phosphene analyses the sound
+and uses mathematical formulas to draw every frame. Shapes, colours and
+movement change with the rhythm, pitch and volume of the music.
 
 Choose from **89 built-in visuals**, including waveforms, equalizers,
-fractals and animated ink drawings. Pin one, let your favourites take
-turns or combine visuals with your own pictures to create a **Show**.
+fractals and animated ink drawings. Keep one on screen or let your
+favourites play in turn.
 
-Built for Apple silicon, Phosphene’s high-performance graphics engine
-can display **up to five different visuals at once**, all following the
-same music.
+A **Show** is a sequence of scenes you put together. Each scene combines
+one of your pictures with a visual that moves to the music.
+
+Phosphene’s high-performance graphics engine uses Apple silicon to draw
+**up to five different visuals at once**. The main window and up to four
+extra windows all follow the same music.
 
 Your music stays on your Mac. There are no accounts, ads or tracking.
 
+<nav class="help-links" aria-label="Phosphene Help">
+  <a class="guide-link" href="{{ "/support/" | relative_url }}#getting-started">Getting started</a>
+  <a class="guide-link" href="{{ "/support/" | relative_url }}#keyboard-shortcuts">Keyboard shortcuts</a>
+  <a class="guide-link" href="{{ "/support/" | relative_url }}#troubleshooting">Troubleshooting</a>
+</nav>
+
 ## What’s new in 1.6.0
 
-<div class="cards">
+<div class="cards guide-cards">
   <div class="card">
     <a href="{{ "/assets/screenshots/new-visuals-1-6.jpg" | relative_url }}">
       <img class="shot" src="{{ "/assets/screenshots/new-visuals-1-6.jpg" | relative_url }}" alt="Nine new visuals in a grid, including two ink drawings, a fractal and a butterfly equalizer" loading="lazy" width="960" height="600">
     </a>
     <h3>22 new visuals</h3>
-    <p>Watch ink drawings of British wildlife come to life, paintings ripple with the music and a watercolour butterfly spread its wings. There are now 89 visuals to choose from.</p>
+    <p>The new visuals include ink drawings of British wildlife, paintings that ripple with the music and a watercolour butterfly whose wingtips open on high notes.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#visuals">How to choose your visuals</a>
   </div>
   <div class="card">
     <a href="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}">
       <img class="shot" src="{{ "/assets/screenshots/show-editor.jpg" | relative_url }}" alt="The Show editor with five scenes, a red sailboat on a mountain lake and controls for image effects" loading="lazy" width="1024" height="640">
     </a>
     <h3>Shows with up to 50 scenes</h3>
-    <p>Click Generate Show and choose your pictures. Phosphene makes a scene for each one, with a visual and two image effects. Drag the scenes into any order you like.</p>
+    <p>In Phosphene, choose <strong>Visuals → Generate Show…</strong> and select your pictures. Phosphene creates one scene per picture, picking a visual and two image effects at random. You can edit and reorder the scenes.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#generate-a-show-from-images">How to generate a Show from pictures</a>
   </div>
   <div class="card">
     <a href="{{ "/assets/screenshots/waveform-silk.jpg" | relative_url }}">
       <img class="shot" src="{{ "/assets/screenshots/waveform-silk.jpg" | relative_url }}" alt="Waveform-Silk forms a ring of glowing pink ribbons against a black background" loading="lazy" width="960" height="600">
     </a>
     <h3>Waveform-Silk</h3>
-    <p>Eight ribbons twist and cross, each following a different part of the music. Play the same song with Rope, Lantern or Moons to see how the rings move in each one.</p>
+    <p>Eight ribbons twist around a ring. Each follows a different part of the music, from bass to treble. Click the sliders in the bottom-right corner of the window to change the colours, ring size and line thickness.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#adjusting-a-visual">How to adjust a visual</a>
   </div>
 </div>
 
@@ -64,65 +76,79 @@ Your music stays on your Mac. There are no accounts, ads or tracking.
     <img class="shot" src="{{ "/assets/screenshots/show-red-sail.jpg" | relative_url }}" alt="A Show in progress with glowing pink waves over a sailboat at sunset" width="640" height="360" loading="lazy">
   </a>
   <div>
-    <p>Project your logo behind the decks, then switch to the next track’s cover art as you mix it in. Phosphene draws the visuals over your pictures in real time, following the music on your Mac.</p>
-    <p>Prepare your scenes in advance and save them as a Show. Change scenes with a shortcut or let the Show run on a loop.</p>
-    <a href="{{ "/support/" | relative_url }}#shows">Make your first Show</a>
+    <p>Project your logo behind the decks, then switch to the next track’s cover art as you mix it in. Prepare your Show in advance, choosing from 37 visuals to play over your pictures.</p>
+    <p>If you use DJ software on your Mac, choose <strong>Audio → All Sound</strong> in Phosphene. You can let the Show loop or change scenes yourself.</p>
+    <p>In Phosphene, use the left and right arrow keys to change scenes. To do this from your DJ app, hold <strong>Control, Option and Command</strong> while pressing either arrow key.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#shows">Read the Shows guide</a>
   </div>
 </div>
 
+## Visuals and music analysis
+
 <div class="feature">
-  <img class="shot" src="{{ "/assets/screenshots/visual-list.jpg" | relative_url }}" alt="The visual list open over Moon Tide, with its Visuals and Shows tabs" loading="lazy" width="960" height="600">
+  <img class="shot" src="{{ "/assets/screenshots/visual-list.jpg" | relative_url }}" alt="The Visuals and Shows tabs above the list of visuals, with Moon Tide in the background" loading="lazy" width="960" height="600">
   <div>
     <h3>Pick your favourites</h3>
-    <p>Press ⌘B and click a name to try it. Tick the visuals you want in the rotation. Press P to pin the one on screen. Look for the sliders in the bottom-right corner to adjust it as it plays.</p>
+    <p>In Phosphene, press <strong>Command + B</strong> and open the <strong>Visuals</strong> tab. Click a name to try a visual. Tick your favourites to play them in turn.</p>
+    <p>Press <strong>P</strong> to keep the current visual on screen. Press it again to resume automatic changes.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#pinning-a-visual">How to pin a visual</a>
   </div>
 </div>
 
 <div class="feature">
   <img class="shot" src="{{ "/assets/screenshots/analyse-music.jpg" | relative_url }}" alt="Analyse Music showing instruments, the spectrum and tempo" loading="lazy" width="960" height="600">
   <div>
-    <h3>Follow a song by ear and eye</h3>
-    <p>Open Analyse Music to see a live spectrum, the tempo and the beat. Watch the names of the instruments and voices Phosphene recognises appear as they come into the mix.</p>
+    <h3>Analyse Music</h3>
+    <p>Choose <strong>Audio → Analyse Music</strong> to see the tempo, beat and live frequency spectrum. As the song plays, Phosphene lists the instruments and voices that macOS recognises.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#analyse-music">How Analyse Music works</a>
   </div>
 </div>
 
-## Listen and watch your way
+## Audio, displays and settings
 
-<div class="cards">
+<div class="cards guide-cards">
   <div class="card">
-    <h3>Choose what plays</h3>
-    <p>Listen to all sound or choose Apple Music, Spotify, TIDAL, Deezer, Amazon Music, VLC, Safari, Chrome or Firefox. Choosing a browser includes all its tabs.</p>
+    <h3>What Phosphene hears</h3>
+    <p>By default, Phosphene follows everything playing on your Mac. To follow one app, choose it in the <strong>Audio</strong> menu. You can select Apple Music, Spotify, TIDAL, Deezer, Amazon Music or VLC. If you choose Safari, Chrome or Firefox, Phosphene hears all the tabs in that browser.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#audio">How to choose an audio source</a>
   </div>
   <div class="card">
-    <h3>Use a second display</h3>
-    <p>Mirror your Show on a projector or open up to four extra windows with different visuals following the same music. Try portrait, square and widescreen layouts with Resize.</p>
+    <h3>Projectors and second displays</h3>
+    <p>Set your projector or TV to <strong>Extended display</strong> in macOS. Choose <strong>Window → New Window → Same as Main Window</strong> in Phosphene. Drag the new window onto the second display to show your audience the visuals and keep the controls on your Mac.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#use-a-projector-or-tv">Projector and TV setup guide</a>
   </div>
   <div class="card">
-    <h3>Set the pace</h3>
-    <p>Choose how long each visual stays on screen. Adjust the quality and frame rate in Settings. Turn on Gentler effects to soften flashes and motion. Some flashes may remain.</p>
+    <h3>Timing and picture quality</h3>
+    <p>In <strong>Settings</strong>, choose how often visuals change and adjust the picture quality and frame rate. Turn on <strong>Gentler effects</strong> to reduce flashes and sudden movement. Some flashes remain.</p>
+    <a class="guide-link" href="{{ "/support/" | relative_url }}#settings">Playback settings explained</a>
   </div>
 </div>
 
-macOS asks for **System Audio Recording** permission so Phosphene can
-hear the sound your Mac plays. Audio stays in memory on your Mac. Phosphene
-never saves or uploads it, and never records your screen or microphone.
-You can pause listening in the Audio menu. Some protected media may be
-unavailable.
+### Why macOS asks for audio recording permission
 
-## A few of the visuals
+Phosphene needs **System Audio Recording** permission to analyse the
+sound playing on your Mac. It never saves or uploads audio and never
+records your screen or microphone.
+
+You can pause audio analysis at any time with **Audio → Pause Listening**.
+Some streaming services protect their audio, so the visuals may not respond.
+
+## Visual gallery
+
+Select a screenshot to see it at full size.
 
 <div class="gallery">
   <figure><a href="{{ "/assets/screenshots/tiny-equalizer.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/tiny-equalizer.jpg" | relative_url }}" alt="Tiny Equalizer: gold, green and cyan ribbons of light weaving across a spectrum of thin bars" loading="lazy" width="960" height="540"></a><figcaption>Tiny Equalizer</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}" alt="Hummingbirds: a green and a blue hummingbird at a pencil-drawn flower, over a meadow and a pale sun" loading="lazy" width="960" height="540"></a><figcaption>Hummingbirds</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}" alt="Bubbleic Transformations: the colours of a soap bubble, rainbow stripes below blue and amber swirls" loading="lazy" width="960" height="540"></a><figcaption>Bubbleic Transformations</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hummingbirds.jpg" | relative_url }}" alt="Hummingbirds: two pencil-drawn birds, one green and one blue, hover by a flower above a meadow" loading="lazy" width="960" height="540"></a><figcaption>Hummingbirds</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/bubbleic-transformations.jpg" | relative_url }}" alt="Bubbleic Transformations: blue and amber swirls float above rainbow stripes like colours on a soap bubble" loading="lazy" width="960" height="540"></a><figcaption>Bubbleic Transformations</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/hidden-blue-zebra.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/hidden-blue-zebra.jpg" | relative_url }}" alt="Hidden Blue Zebra: black and cream stripes swirling into two whirlpools, crossed by electric blue lines" loading="lazy" width="960" height="540"></a><figcaption>Hidden Blue Zebra</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}" alt="The Great Ketchup Debate: an LED equalizer of peach, pink and magenta blocks, mirrored below, on dark blue" loading="lazy" width="960" height="540"></a><figcaption>The Great Ketchup Debate</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}" alt="Boring Is Underrated: a felt-paper landscape, a pale sun in paper rings, cream clouds and brick columns over layered paper waves" loading="lazy" width="960" height="540"></a><figcaption>Boring Is Underrated</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}" alt="The Conclusionless Approach: a neon equalizer of glowing blocks, cyan through violet and magenta to amber, over a wet floor with coloured smoke above" loading="lazy" width="960" height="540"></a><figcaption>The Conclusionless Approach</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}" alt="From orange to volta: a ring of orange, pink and violet spectrum bars round a starburst, with a mirrored waveform reaching to both edges" loading="lazy" width="960" height="540"></a><figcaption>From orange to volta</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}" alt="Visualised Cactus Void: a violet vortex of cactus sheets round a glowing eye, two round cactuses and a dark pool mirroring it all" loading="lazy" width="960" height="540"></a><figcaption>Visualised Cactus Void</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}" alt="Eight-Bit Might Have Been a Dream: a tunnel of jagged 8-bit arches over a grid floor, in big pixels and four colours" loading="lazy" width="960" height="540"></a><figcaption>Eight-Bit Might Have Been a Dream</figcaption></figure>
-  <figure><a href="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}" alt="The 70s Never Come Back: dreaming women, a whale, a cat and a deer on a soft 70s tapestry" loading="lazy" width="960" height="540"></a><figcaption>The 70s Never Come Back</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-great-ketchup-debate.jpg" | relative_url }}" alt="The Great Ketchup Debate: peach, pink and magenta bars rise and fall across a navy grid" loading="lazy" width="960" height="540"></a><figcaption>The Great Ketchup Debate</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/boring-is-underrated.jpg" | relative_url }}" alt="Boring Is Underrated: a pale sun, cream clouds and brick columns above waves of layered paper" loading="lazy" width="960" height="540"></a><figcaption>Boring Is Underrated</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-conclusionless-approach.jpg" | relative_url }}" alt="The Conclusionless Approach: neon equalizer bars reflect on a wet floor beneath coloured smoke" loading="lazy" width="960" height="540"></a><figcaption>The Conclusionless Approach</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/from-orange-to-volta.jpg" | relative_url }}" alt="From orange to volta: orange, pink and violet bars surround a starburst, with a waveform on either side" loading="lazy" width="960" height="540"></a><figcaption>From orange to volta</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/visualised-cactus-void.jpg" | relative_url }}" alt="Visualised Cactus Void: two round cacti and a violet spiral around a glowing eye reflect in a dark pool" loading="lazy" width="960" height="540"></a><figcaption>Visualised Cactus Void</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/eight-bit-might-have-been-a-dream.jpg" | relative_url }}" alt="Eight-Bit Might Have Been a Dream: a tunnel of jagged, pixelated arches above a grid floor" loading="lazy" width="960" height="540"></a><figcaption>Eight-Bit Might Have Been a Dream</figcaption></figure>
+  <figure><a href="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/the-70s-never-come-back.jpg" | relative_url }}" alt="The 70s Never Come Back: a 1970s-style tapestry with sleeping women, a whale, a cat and a deer" loading="lazy" width="960" height="540"></a><figcaption>The 70s Never Come Back</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}" alt="Cyber Folk Art: owls, foxes, eyes, suns and moons on a woven tapestry, with ribbons across it" loading="lazy" width="960" height="540"></a><figcaption>Cyber Folk Art</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/rose-curve.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/rose-curve.jpg" | relative_url }}" alt="Rose Curve: three velvet-red roses on their thorny stems, with buds" loading="lazy" width="960" height="540"></a><figcaption>Rose Curve</figcaption></figure>
   <figure><a href="{{ "/assets/screenshots/quark-gluon-beauty-salon.jpg" | relative_url }}"><img class="shot" src="{{ "/assets/screenshots/quark-gluon-beauty-salon.jpg" | relative_url }}" alt="Quark–Gluon Beauty Salon: glowing balls of swirling smoke, each with three bright quarks" loading="lazy" width="960" height="540"></a><figcaption>Quark–Gluon Beauty Salon</figcaption></figure>
@@ -139,14 +165,14 @@ unavailable.
 
 **22 new visuals bring the total to 89**
 
-- **Pen Paper Ink Concept 1 to 4** take you through pages of ink drawings,
-  from abstract comic panels and British wildlife to a night concert.
+- The four **Pen Paper Ink Concept** visuals feature ink drawings of
+  abstract comic panels, wildlife and a night concert.
 - In **Dancing Colours A, B, DAX and Blink**, paintings drift, bend and
   ripple with the music.
-- Zoom into three fractals in **F: Morton's smile is a cube**,
-  **F: Monochrome Just There** and **F: Monochrome - Ekecs**.
-- Explore three new **Galaxy** visuals. Try **Useless, Yet Necessary**,
-  **A Macaca at Every Galaxy’s Centre?** or **Cosmic Spectrogram**.
+- **F: Morton's smile is a cube**, **F: Monochrome Just There** and
+  **F: Monochrome - Ekecs** explore three different fractals.
+- The three new **Galaxy** visuals are **Useless, Yet Necessary**,
+  **A Macaca at Every Galaxy’s Centre?** and **Cosmic Spectrogram**.
 - **Waveform-Silk**, **Waveform-Rope**, **Waveform-Lantern** and
   **Waveform-Moons** turn sound waves into moving rings.
 - **EQ-11 Before It Disappeared** and **EQ 12 - Electronic Butterfly**
@@ -154,34 +180,34 @@ unavailable.
 - The collection also includes **Neon Monkeys Listen to the Neon Orchestra**
   and **D - Happy warps are happy warps**.
 
-**Make a Show from your pictures**
+**Shows with your own pictures**
 
-- **Generate Show** makes a scene for each picture you choose and adds
-  a visual and two image effects to each one.
-- A Show can have up to 50 scenes. Name them, duplicate them and drag
-  them into order.
-- Set how long each scene lasts and how it starts. Choose a quick cut,
-  a short fade or a slow fade.
-- Press **1** to **9** to jump straight to one of the first nine scenes.
-  The screen stays on while your Show plays.
+- **Generate Show** creates a scene for each picture you choose, with
+  a visual and two image effects.
+- A Show can have up to 50 scenes. You can name, duplicate and reorder them.
+- Each scene can wait for your cue or advance on a timer. For each
+  transition, choose a quick cut, a short fade or a slow fade.
+- Press **1** to **9** to jump to any of the first nine scenes.
+- Your screen stays on while a Show plays.
 
-**More ways to adjust what you see**
+**Visual controls and window sizes**
 
-- Change the colours, size and movement of many visuals while the music
-  plays. In a Show, each scene remembers its own settings.
-- Use **Resize** to switch to a square, portrait or widescreen window.
-  Press **⌘0** to restore its previous size and position.
-- **Waveform Rings** has a new design and a new name, **Waveform-Light**.
-  Existing Shows use the new design automatically. All five Waveform
-  visuals respond more quickly to short notes, drum rolls and changes
-  in the singer’s pitch.
+- You can adjust many visuals as the music plays. In the Show editor,
+  you can save different colours, sizes and other settings for each scene.
+- **Resize** changes the main window to portrait, square or landscape.
+  Press **Command + 0** to restore the size and position it had before
+  you chose a preset.
+- All five Waveform visuals respond more quickly to short notes, drum
+  rolls and changes in a singer’s pitch. Shows that used **Waveform Rings**
+  now play the redesigned **Waveform-Light** automatically.
 
-**Fixes and small improvements**
+**Fixes**
 
-- If a Show couldn’t be read, Phosphene tries again the next time you
-  open the Shows tab.
-- If an extra window ran out of memory, closing and reopening it gives
-  the visual another chance to load.
+- If Phosphene can’t read a saved Show, it tries again the next time
+  you open the **Shows** tab.
+- If an extra window says “not enough memory”, close all extra windows
+  using that visual. Phosphene now tries to load it again when you
+  open it in a new window.
 
 ### 1.5 (20 December 2026)
 
@@ -269,18 +295,18 @@ The first version, on the Mac App Store.
 
 <div class="cards">
   <div class="card">
-    <h3><a href="{{ "/support/" | relative_url }}">Help</a></h3>
-    <p>How to get started, the keys, and what to try if something isn't working.</p>
+    <h3><a class="guide-link" href="{{ "/support/" | relative_url }}">Help &amp; Support</a></h3>
+    <p>Browse the full guide to visuals, Shows, audio and displays.</p>
   </div>
   <div class="card">
-    <h3><a href="{{ "/privacy/" | relative_url }}">Privacy</a></h3>
-    <p>See how Phosphene handles sound and the pictures you choose.</p>
+    <h3><a class="guide-link" href="{{ "/privacy/" | relative_url }}">Privacy policy</a></h3>
+    <p>See how Phosphene handles audio and pictures, and what it saves on your Mac.</p>
   </div>
   <div class="card">
-    <h3><a href="https://github.com/janosvajda/phosphene-site/issues">Tell me about a problem</a></h3>
-    <p>Report a problem on GitHub. Your report will be public, so please leave out personal details.</p>
+    <h3><a class="guide-link" href="https://github.com/janosvajda/phosphene-site/issues">Problem reports on GitHub</a></h3>
+    <p>Check existing reports or describe a problem you’ve found. Reports are public, so leave out personal details and recordings.</p>
   </div>
 </div>
 
 <p class="site-footer">Phosphene and all built-in visuals and artwork © 2026 Jan Vajda.<br>
-You can see my paintings, drawings, and other artwork at <a href="https://janosvajda.com" target="_blank" rel="noopener">janosvajda.com</a></p>
+More paintings and drawings by Jan Vajda at <a href="https://janosvajda.com" target="_blank" rel="noopener">janosvajda.com (opens in a new tab)</a></p>
