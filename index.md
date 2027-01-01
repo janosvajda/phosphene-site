@@ -1,12 +1,12 @@
 ---
 title: Phosphene
-description: "A free music visualiser for Apple silicon Macs. Explore 89 visuals or make a Show with your own pictures and up to 50 scenes."
+description: "Phosphene is a free, real-time music visualiser for Apple silicon Macs. Choose from 89 visuals, run up to five at once or make a Show with your own pictures."
 ---
 
 <div class="hero">
   <img class="icon" src="{{ "/assets/phosphene-256.png" | relative_url }}" alt="Phosphene app icon" width="112" height="112">
   <h1>Phosphene</h1>
-  <p class="tagline">See the music playing on your Mac</p>
+  <p class="tagline">Real-time music visualisation for Mac</p>
   <p class="facts">Version 1.6.0 · <time datetime="2027-01-02">2 January 2027</time> · Free for Macs with Apple silicon and macOS 14.2 or later</p>
   <div class="buttons">
     <a class="button primary" href="https://apps.apple.com/app/id6825656686">Get it on the Mac App Store</a>
@@ -16,14 +16,20 @@ description: "A free music visualiser for Apple silicon Macs. Explore 89 visuals
   <img class="shot hero-shot" src="{{ "/assets/screenshots/cyber-folk-art.jpg" | relative_url }}" alt="Cyber Folk Art: owls, foxes, eyes, suns and moons on a woven tapestry, with ribbons across it" width="960" height="540">
 </div>
 
-Play a song and watch the bass lift a stack of glowing hoops. Follow the
-singer’s pitch across a sky of stars, or watch a robin play a record in a
-book of ink drawings. Phosphene draws as you listen, following the notes
-and drum hits in real time.
+Phosphene is a free, real-time music visualisation app for Mac. It analyses
+the music playing in your favourite app or browser and uses mathematical
+formulas to draw every frame. The shapes, colours and movement respond to
+the rhythm, pitch and volume of the music.
 
-Choose from **89 original visuals**. Let your favourites take turns on the
-beat or pin one for the whole album. Phosphene is free, with no accounts,
-advertising or tracking. Your music stays on your Mac.
+Choose from **89 built-in visuals**, including waveforms, equalizers,
+fractals and animated ink drawings. Pin one, let your favourites take
+turns or combine visuals with your own pictures to create a **Show**.
+
+Built for Apple silicon, Phosphene’s high-performance graphics engine
+can display **up to five different visuals at once**, all following the
+same music.
+
+Your music stays on your Mac. There are no accounts, ads or tracking.
 
 ## What’s new in 1.6.0
 
